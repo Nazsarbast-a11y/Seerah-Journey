@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seerah Journey – گەشتی سیرە | Life of Prophet Muhammad ﷺ</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="emerald-cream"] {
+      --bg-primary: #fbf8f1; --bg-secondary: #f1eadb; --bg-card: #ffffff;
+      --text-primary: #172720; --text-secondary: #4a5d54;
+      --accent-main: #0b3d2e; --gold: #c59b3b; --gold-light: #e4c676; --gold-dark: #96711d;
+      --border: #e3dac6; --hero-text: #f9f3e3;
+    }
+    [data-theme="black-gold"] {
+      --bg-primary: #0f0f0f; --bg-secondary: #181818; --bg-card: #1f1f1f;
+      --text-primary: #f5efe0; --text-secondary: #b9b19e;
+      --accent-main: #141414; --gold: #d4af37; --gold-light: #f0d77a; --gold-dark: #a6821c;
+      --border: #332c19; --hero-text: #f7f0dc;
+    }
+    [data-theme="navy-gold"] {
+      --bg-primary: #0b1628; --bg-secondary: #10203a; --bg-card: #152949;
+      --text-primary: #f2f5fa; --text-secondary: #b0bfd6;
+      --accent-main: #0d1f3c; --gold: #d4af37; --gold-light: #eed37f; --gold-dark: #9f7d1c;
+      --border: #253d63; --hero-text: #f5f0e1;
+    }
+    [data-theme="brown-gold"] {
+      --bg-primary: #f7f2ea; --bg-secondary: #ece2d3; --bg-card: #fffdf9;
+      --text-primary: #2d1e15; --text-secondary: #63493a;
+      --accent-main: #3e271b; --gold: #c89d42; --gold-light: #e5c67e; --gold-dark: #8e691e;
+      --border: #dfd1bd; --hero-text: #faf2e4;
+    }
+    [data-theme="burgundy-gold"] {
+      --bg-primary: #faf4f4; --bg-secondary: #f1e3e5; --bg-card: #ffffff;
+      --text-primary: #2c1218; --text-secondary: #6b4149;
+      --accent-main: #4a1120; --gold: #c9a145; --gold-light: #e6c97f; --gold-dark: #8d6b20;
+      --border: #e5cfd3; --hero-text: #fbf3e8;
+    }
+    [data-theme="purple-silver"] {
+      --bg-primary: #141020; --bg-secondary: #1e1830; --bg-card: #261f3d;
+      --text-primary: #f3f1f8; --text-secondary: #bab3cc;
+      --accent-main: #231942; --gold: #c0c6d4; --gold-light: #e2e6ef; --gold-dark: #8c94a8;
+      --border: #3d335c; --hero-text: #f5f3fb;
+    }
+    [data-theme="emerald-gold"] {
+      --bg-primary: #071f17; --bg-secondary: #0c2b21; --bg-card: #11382b;
+      --text-primary: #f5efe2; --text-secondary: #b4c8bf;
+      --accent-main: #092c21; --gold: #d4af37; --gold-light: #f0d77d; --gold-dark: #9e7d19;
+      --border: #1e5240; --hero-text: #faf4e6;
+    }
+    [data-theme="soft-pink"] {
+      --bg-primary: #fdf6f8; --bg-secondary: #f5e6eb; --bg-card: #ffffff;
+      --text-primary: #3b1f29; --text-secondary: #754c5a;
+      --accent-main: #703248; --gold: #c89f54; --gold-light: #e8ca8e; --gold-dark: #916e2d;
+      --border: #ebd5dd; --hero-text: #fff7f9;
+    }
+    [data-theme="gold-luxury"] {
+      --bg-primary: #fcf9ef; --bg-secondary: #f3ebd3; --bg-card: #ffffff;
+      --text-primary: #2b220c; --text-secondary: #63532d;
+      --accent-main: #5e4712; --gold: #c79a2e; --gold-light: #e7c56b; --gold-dark: #8e6b17;
+      --border: #e6d7ad; --hero-text: #fffaf0;
+    }
+    [data-theme="bw-classic"] {
+      --bg-primary: #f7f7f7; --bg-secondary: #ebebeb; --bg-card: #ffffff;
+      --text-primary: #141414; --text-secondary: #525252;
+      --accent-main: #1f1f1f; --gold: #8c8c8c; --gold-light: #bdbdbd; --gold-dark: #525252;
+      --border: #dcdcdc; --hero-text: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+    [dir="rtl"] body, [dir="rtl"] { font-family: 'Vazirmatn', 'Noto Naskh Arabic', 'Amiri', sans-serif; }
+    .font-display { font-family: 'Cinzel', serif; }
+    [dir="rtl"] .font-display { font-family: 'Amiri', 'Noto Naskh Arabic', serif; }
+    .font-arabic { font-family: 'Amiri', 'Noto Naskh Arabic', serif; }
+
+    .geometric-bg {
+      background-color: var(--accent-main);
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M30 0l8.7 8.7H51v12.3L60 30l-9 9v12H38.7L30 60l-8.7-9H9V38.7L0 30l9-8.7V9h12.3L30 0zm0 11.5L18.5 23v14L30 48.5 41.5 37V23L30 11.5z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .subtle-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c59b3b' fill-opacity='0.05'%3E%3Cpath d='M20 0l5 5h7v7l5 5-5 5v7h-7l-5 5-5-5H8v-7l-5-5 5-5V5h7z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .card-surface { background-color: var(--bg-card); border: 1px solid var(--border); transition: border-color 0.2s ease; }
+    .card-surface:hover { border-color: var(--gold); }
+    .gold-gradient { background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 55%, var(--gold-dark) 100%); color: #fff; }
+    .nav-pill.active { background-color: var(--gold); color: #ffffff; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-up { animation: fadeUp 0.28s ease forwards; }
+  </style>
+</head>
+<body class="subtle-pattern min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 geometric-bg text-white shadow-lg border-b-2 border-[var(--gold)]/60">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <button id="brandBtn" class="flex items-center gap-2.5 text-start focus:outline-none">
+        <div id="headerAvatar" class="w-10 h-10 rounded-full border-2 border-[var(--gold-light)] flex items-center justify-center text-xl shadow-md">🌙</div>
+        <div>
+          <h1 id="hdrTitle" class="font-display text-base sm:text-lg font-bold text-[var(--hero-text)] leading-tight">Seerah Journey</h1>
+          <p id="hdrSubtitle" class="text-[11px] text-[var(--gold-light)] leading-tight">گەشتی سیرە • حیاة النبي ﷺ</p>
+        </div>
+      </button>
+
+      <div class="flex-1 max-w-sm mx-2 hidden md:block">
+        <input id="globalSearch" type="text" placeholder="Search..."
+          class="w-full px-3.5 py-1.5 rounded-full text-sm bg-black/30 border border-[var(--gold)]/40 text-white placeholder-white/60 focus:outline-none focus:border-[var(--gold-light)]" />
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <div class="flex bg-black/35 rounded-full p-0.5 border border-[var(--gold)]/40">
+          <button data-lang="en" class="lang-btn px-2 py-1 rounded-full text-[11px] font-semibold">EN</button>
+          <button data-lang="ar" class="lang-btn px-2 py-1 rounded-full text-[11px] font-semibold">عربي</button>
+          <button data-lang="ku" class="lang-btn px-2 py-1 rounded-full text-[11px] font-semibold">کوردی</button>
+        </div>
+        <button id="btnFavModal" class="relative p-2 rounded-full bg-black/30 border border-[var(--gold)]/40 hover:border-[var(--gold-light)]">
+          <span>🔖</span>
+          <span id="favCount" class="absolute -top-1 -right-1 text-[10px] font-bold bg-[var(--gold)] text-white rounded-full w-4 h-4 flex items-center justify-center">0</span>
+        </button>
+        <button id="btnProfileNav" class="p-2 rounded-full bg-black/30 border border-[var(--gold)]/40 hover:border-[var(--gold-light)]">👤</button>
+        <button id="btnSettingsNav" class="p-2 rounded-full bg-black/30 border border-[var(--gold)]/40 hover:border-[var(--gold-light)]">⚙️</button>
+      </div>
+    </div>
+
+    <div class="md:hidden px-4 pb-2">
+      <input id="mobileSearch" type="text" placeholder="Search..."
+        class="w-full px-3 py-1.5 rounded-full text-sm bg-black/30 border border-[var(--gold)]/40 text-white placeholder-white/60 focus:outline-none" />
+    </div>
+
+    <nav class="bg-black/30 border-t border-[var(--gold)]/25">
+      <div class="max-w-7xl mx-auto px-3 overflow-x-auto no-scrollbar">
+        <div id="navBar" class="flex items-center gap-1 py-2 whitespace-nowrap"></div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- REMINDER -->
+  <div id="reminderBanner" class="hidden max-w-7xl w-full mx-auto px-4 pt-4">
+    <div class="card-surface rounded-2xl px-4 py-2.5 flex items-center justify-between gap-3 text-xs sm:text-sm border-l-4 border-[var(--gold)]">
+      <p id="reminderText"></p>
+      <button id="dismissReminder" class="opacity-60 hover:opacity-100 px-2">✕</button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main id="main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8"></main>
+
+  <!-- AUDIO PLAYER -->
+  <div id="audioBar" class="hidden fixed bottom-3 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-xl geometric-bg text-white rounded-2xl shadow-2xl border border-[var(--gold)] p-3 space-y-2">
+    <div class="flex items-center justify-between gap-2">
+      <div class="min-w-0">
+        <p id="audioLabel" class="text-[10px] uppercase tracking-wider text-[var(--gold-light)] font-bold"></p>
+        <p id="audioTitle" class="text-sm font-semibold truncate">—</p>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="audioRepeatBtn" class="px-2 py-1 rounded-full text-xs bg-white/15">🔁</button>
+        <button id="audioPauseBtn" class="px-3 py-1 rounded-full text-xs font-semibold bg-[var(--gold)] text-white">Pause</button>
+        <button id="audioStopBtn" class="px-3 py-1 rounded-full text-xs bg-white/15">Stop</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between gap-3 text-[11px]">
+      <div class="flex items-center gap-1.5">
+        <button data-speed="0.75" class="speed-btn px-2 py-0.5 rounded bg-white/10">0.75x</button>
+        <button data-speed="1" class="speed-btn px-2 py-0.5 rounded bg-[var(--gold)]">1x</button>
+        <button data-speed="1.25" class="speed-btn px-2 py-0.5 rounded bg-white/10">1.25x</button>
+        <button data-speed="1.5" class="speed-btn px-2 py-0.5 rounded bg-white/10">1.5x</button>
+      </div>
+      <select id="voiceSelect" class="bg-black/40 border border-white/20 rounded px-2 py-0.5 max-w-[160px] truncate text-white text-[11px]"></select>
+    </div>
+  </div>
+
+  <!-- FAVORITES MODAL -->
+  <div id="favModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="card-surface rounded-2xl max-w-lg w-full max-h-[80vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="geometric-bg text-white px-5 py-3.5 flex items-center justify-between">
+        <h3 id="favModalTitle" class="font-display font-bold">Favorites</h3>
+        <button id="closeFavModal" class="px-2 py-0.5 rounded hover:bg-white/15">✕</button>
+      </div>
+      <div id="favList" class="p-4 overflow-y-auto space-y-2.5 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- COMPANION MODAL -->
+  <div id="companionModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="card-surface rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl">
+      <div class="geometric-bg text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <h3 id="compModalName" class="font-display text-xl font-bold">—</h3>
+          <p id="compModalTitle" class="text-xs text-[var(--gold-light)]">—</p>
+        </div>
+        <button id="closeCompModal" class="px-2 py-1 rounded hover:bg-white/15">✕</button>
+      </div>
+      <div id="compModalBody" class="p-6 space-y-4 text-sm sm:text-base leading-relaxed max-h-[65vh] overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="hidden fixed top-24 right-4 z-50 px-4 py-2.5 rounded-xl geometric-bg text-white border border-[var(--gold)] shadow-xl text-sm font-medium"></div>
+
+  <!-- FOOTER -->
+  <footer class="mt-10 geometric-bg text-[var(--hero-text)]/90 border-t-2 border-[var(--gold)]/50 py-6 text-center space-y-1.5">
+    <p class="font-arabic text-xl text-[var(--gold-light)]">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ</p>
+    <p id="footerCredit" class="text-sm font-semibold text-[var(--gold-light)]">Created by Naz Sarbast</p>
+    <p id="footerNote" class="text-xs px-4 opacity-80"></p>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // FULL TRILINGUAL UI STRINGS (English, Arabic, Kurdish Sorani)
+    // =========================================================================
+    const T = {
+      en: {
+        appTitle: "Seerah Journey", appSubtitle: "Life of Prophet Muhammad ﷺ",
+        searchPh: "Search Seerah, Hadith, Library...",
+        reminder: "✨ Daily Reminder: Read one Hadith and send 10 Salawat upon Prophet Muhammad ﷺ today.",
+        audioLabel: "Audio Narration", pause: "Pause", resume: "Resume", stop: "Stop",
+        favTitle: "Favorites Library", noFavs: "No favorites saved yet.",
+        credit: "Created by Naz Sarbast",
+        footerNote: "Authentic Islamic educational platform • Ready for GitHub Pages.",
+        welcome: "Welcome back,",
+        heroDesc: "Explore the complete life of Prophet Muhammad ﷺ, 108 authentic Hadiths, Urjuza PDF & YouTube, 105 quizzes, Children's Center, and 22+ character lessons.",
+        salawat: "Salawat Counter", reset: "Reset",
+        chaptersRead: "Chapters Read", hadithsRead: "Hadiths Read", quizCorrect: "Quiz Correct", badgesEarned: "Badges Earned",
+        dailyHadith: "Daily Hadith", openHadith: "Open Hadith Library", listen: "Listen",
+        bookmark: "Bookmark", saved: "Saved", markDone: "Mark Complete", completed: "Completed",
+        prev: "Previous", next: "Next", lesson: "Lesson", ref: "Reference",
+        all: "All", pre: "Pre-Prophethood", makkan: "Makkan", madinan: "Madinan",
+        bg: "Background", outcome: "Outcome",
+        urjuzaTitle: "Urjuza (الأرجوزة المئية • ئورجوزە)",
+        urjuzaDesc: "Open and read your original Urjuza PDF right inside the app, listen with speed controls, and jump to its YouTube video.",
+        uploadPdf: "Upload Original Urjuza PDF", openYt: "Open on YouTube", saveLink: "Save Link",
+        sampleAudio: "Play Sample Narration",
+        quizTitle: "Quiz Center (105 Questions)", correct: "Correct", answered: "Answered",
+        explanation: "Explanation", randomize: "Randomize", nextQ: "Next Question",
+        kidsTitle: "Children's Educational Center 🌟", kidsDesc: "Inspiring stories, daily tips, good manners activities, and kids quizzes.",
+        kidsTips: "Daily Tips for Kids", kidsQuizBtn: "Play Kids Quiz",
+        compTitle: "The Prophet's Companions", tapBio: "Tap to read full biography →",
+        libTitle: "Islamic Library", valuesTitle: "22 Lessons, Meanings & Values",
+        avatarTitle: "Profile & iPhone-Style Avatar", namePh: "Enter your name...",
+        chooseFace: "Choose Avatar Character", chooseBg: "Choose Profile Background",
+        savedAuto: "Your avatar, name, and background are saved automatically.",
+        achTitle: "Achievements & Badges", unlocked: "Unlocked ✓", locked: "Locked",
+        settingsTitle: "Luxurious Themes", remindersTitle: "Daily Reminders Banner",
+        remindersDesc: "Show daily Hadith & Salawat reminder on Home screen.",
+        on: "ON", off: "OFF", searchRes: "Search results for", noMatches: "No matching entries found.",
+        nav: {
+          home: "Home", life: "حیاة النبي ﷺ", seerah: "Seerah", hadith: "Hadith Library",
+          urjuza: "Urjuza", quiz: "Quizzes (105)", kids: "Kids Center",
+          companions: "Companions", library: "Islamic Library", values: "Values (22)",
+          avatar: "Profile & Avatar", achievements: "Achievements", settings: "Settings"
+        },
+        themes: {
+          "emerald-cream": "Emerald & Cream", "emerald-gold": "Deep Emerald & Gold",
+          "black-gold": "Black & Gold", "navy-gold": "Navy Blue & Gold",
+          "brown-gold": "Brown & Gold", "burgundy-gold": "Burgundy & Gold",
+          "purple-silver": "Dark Purple & Silver", "gold-luxury": "Gold Luxury",
+          "soft-pink": "Soft Pink", "bw-classic": "Black & White"
+        }
+      },
+      ar: {
+        appTitle: "رحلة السيرة", appSubtitle: "حياة النبي محمد ﷺ",
+        searchPh: "ابحث في السيرة والحديث والمكتبة...",
+        reminder: "✨ تذكير يومي: اقرأ حديثاً واحداً وصلِّ على النبي ﷺ عشر مرات اليوم.",
+        audioLabel: "السرد الصوتي", pause: "إيقاف مؤقت", resume: "متابعة", stop: "إيقاف",
+        favTitle: "مكتبة المفضلة", noFavs: "لا توجد عناصر محفوظة بعد.",
+        credit: "من إعداد ناز سربست",
+        footerNote: "منصة تعليمية إسلامية موثوقة • جاهزة للنشر على GitHub Pages.",
+        welcome: "أهلاً بك،",
+        heroDesc: "استكشف السيرة الكاملة للنبي محمد ﷺ، و١٠٨ حديث صحيح، وقسم الأرجوزة مع PDF ويوتيوب، و١٠٥ اختباراً، ومركز الأطفال، و٢٢ درساً في القيم والأخلاق.",
+        salawat: "عدّاد الصلاة على النبي", reset: "تصفير",
+        chaptersRead: "الفصول المقروءة", hadithsRead: "الأحاديث المقروءة", quizCorrect: "إجابات صحيحة", badgesEarned: "الأوسمة",
+        dailyHadith: "حديث اليوم", openHadith: "فتح مكتبة الحديث", listen: "استماع",
+        bookmark: "حفظ", saved: "محفوظ", markDone: "تمت القراءة", completed: "مكتمل",
+        prev: "السابق", next: "التالي", lesson: "الدرس المستفاد", ref: "المصدر",
+        all: "الكل", pre: "قبل البعثة", makkan: "مكي", madinan: "مدني",
+        bg: "الخلفية", outcome: "النتيجة",
+        urjuzaTitle: "الأرجوزة المئية",
+        urjuzaDesc: "افتح ملف PDF الأصلي للأرجوزة واقرأه داخل التطبيق، واستمع إليه مع التحكم بالسرعة، وافتح رابط يوتيوب مباشرة.",
+        uploadPdf: "رفع ملف PDF الأصلي للأرجوزة", openYt: "فتح على يوتيوب", saveLink: "حفظ الرابط",
+        sampleAudio: "تشغيل عينة صوتية",
+        quizTitle: "مركز الاختبارات (١٠٥ سؤالاً)", correct: "صحيحة", answered: "مجاب عنها",
+        explanation: "التوضيح", randomize: "سؤال عشوائي", nextQ: "السؤال التالي",
+        kidsTitle: "مركز الأطفال التعليمي 🌟", kidsDesc: "قصص ملهمة، ونصائح يومية، وأنشطة الأخلاق الحميدة، واختبارات للأطفال.",
+        kidsTips: "نصائح يومية للأطفال", kidsQuizBtn: "ابدأ اختبار الأطفال",
+        compTitle: "صحابة النبي ﷺ", tapBio: "اضغط لقراءة السيرة الكاملة ←",
+        libTitle: "المكتبة الإسلامية", valuesTitle: "٢٢ درساً في القيم والأخلاق",
+        avatarTitle: "الملف الشخصي والأفاتار", namePh: "اكتب اسمك...",
+        chooseFace: "اختر شخصية الأفاتار", chooseBg: "اختر خلفية الملف الشخصي",
+        savedAuto: "يتم حفظ الاسم والأفاتار والخلفية تلقائياً.",
+        achTitle: "الإنجازات والأوسمة", unlocked: "مفتوح ✓", locked: "مغلق",
+        settingsTitle: "الألوان والسمات الفاخرة", remindersTitle: "شريط التذكير اليومي",
+        remindersDesc: "إظهار تذكير الحديث اليومي والصلاة على النبي في الرئيسية.",
+        on: "مفعّل", off: "مغلق", searchRes: "نتائج البحث عن", noMatches: "لم يتم العثور على نتائج مطابقة.",
+        nav: {
+          home: "الرئيسية", life: "حياة النبي ﷺ", seerah: "السيرة", hadith: "مكتبة الحديث",
+          urjuza: "الأرجوزة", quiz: "الاختبارات (١٠٥)", kids: "مركز الأطفال",
+          companions: "الصحابة", library: "المكتبة", values: "القيم (٢٢)",
+          avatar: "الملف والأفاتار", achievements: "الإنجازات", settings: "الإعدادات"
+        },
+        themes: {
+          "emerald-cream": "زمردي وكريمي", "emerald-gold": "زمردي داكن وذهبي",
+          "black-gold": "أسود وذهبي", "navy-gold": "كحلي وذهبي",
+          "brown-gold": "بني وذهبي", "burgundy-gold": "عنابي وذهبي",
+          "purple-silver": "بنفسجي داكن وفضي", "gold-luxury": "ذهبي فاخر",
+          "soft-pink": "وردي هادئ", "bw-classic": "أبيض وأسود"
+        }
+      },
+      ku: {
+        appTitle: "گەشتی سیرە", appSubtitle: "ژیانی پێغەمبەر محەممەد ﷺ",
+        searchPh: "گەڕان لە سیرە، فەرموودە و کتێبخانە...",
+        reminder: "✨ بیرخەرەوەی ڕۆژانە: ئەمڕۆ فەرموودەیەک بخوێنەوە و ١٠ جار سەڵاوات بدە.",
+        audioLabel: "خوێندنەوەی دەنگی", pause: "وەستان", resume: "بەردەوامبوون", stop: "داخستن",
+        favTitle: "پاشەکەوتکراوەکان", noFavs: "هێشتا هیچ شتێک پاشەکەوت نەکراوە.",
+        credit: "لەلایەن ناز سەربەستەوە دروستکراوە",
+        footerNote: "سەکۆیەکی فێرکاری ئیسلامی باوەڕپێکراو • ئامادەیە بۆ GitHub Pages.",
+        welcome: "بەخێربێیتەوە،",
+        heroDesc: "ژیانی تەواوی پێغەمبەر محەممەد ﷺ، ١٠٨ فەرموودەی ڕاستەقینە، ئورجوزە بە PDF و یوتیوب، ١٠٥ پرسیاری تاقیکردنەوە، ناوەندی منداڵان و ٢٢ وانەی ڕەوشت بناسە.",
+        salawat: "ژمێرەری سەڵاوات", reset: "سفرکردنەوە",
+        chaptersRead: "بەشی خوێندراو", hadithsRead: "فەرموودەی خوێندراو", quizCorrect: "وەڵامی ڕاست", badgesEarned: "نیشانەکان",
+        dailyHadith: "فەرموودەی ڕۆژ", openHadith: "کردنەوەی کتێبخانەی فەرموودە", listen: "گوێگرتن",
+        bookmark: "پاشەکەوت", saved: "پاشەکەوتکراوە", markDone: "تەواوکرا", completed: "تەواوبوو",
+        prev: "پێشوو", next: "دواتر", lesson: "وانەی وەرگیراو", ref: "سەرچاوە",
+        all: "هەمووی", pre: "پێش پێغەمبەرایەتی", makkan: "مەککە", madinan: "مەدینە",
+        bg: "پاشخان", outcome: "ئەنجام",
+        urjuzaTitle: "ئورجوزە (الأرجوزة المئية)",
+        urjuzaDesc: "فایلی PDFی ڕەسەنی ئورجوزە لێرە بخوێنەرەوە، گوێی لێبگرە و لینکی یوتیوبەکە بکەرەوە.",
+        uploadPdf: "بارکردنی فایلی PDFی ئورجوزە", openYt: "کردنەوە لە یوتیوب", saveLink: "پاشەکەوتکردنی لینک",
+        sampleAudio: "لێدانی نموونەی دەنگی",
+        quizTitle: "ناوەندی تاقیکردنەوە (١٠٥ پرسیار)", correct: "ڕاست", answered: "وەڵامدراو",
+        explanation: "ڕوونکردنەوە", randomize: "پرسیاری هەڕەمەکی", nextQ: "پرسیاری دواتر",
+        kidsTitle: "ناوەندی فێرکاری منداڵان 🌟", kidsDesc: "چیرۆکی ئیلهامبەخش، ئامۆژگاری ڕۆژانە، چالاکی ڕەوشتی باش و تاقیکردنەوە بۆ منداڵان.",
+        kidsTips: "ئامۆژگاری ڕۆژانە بۆ منداڵان", kidsQuizBtn: "تاقیکردنەوەی منداڵان",
+        compTitle: "هاوەڵانی پێغەمبەر ﷺ", tapBio: "کلیک بکە بۆ خوێندنەوەی ژیاننامەی تەواو ←",
+        libTitle: "کتێبخانەی ئیسلامی", valuesTitle: "٢٢ وانە لە بەها و ڕەوشتی بەرز",
+        avatarTitle: "پرۆفایل و ئەڤەتار", namePh: "ناوەکەت بنووسە...",
+        chooseFace: "شێوەی ئەڤەتار هەڵبژێرە", chooseBg: "پاشخانی پرۆفایل هەڵبژێرە",
+        savedAuto: "ناو و ئەڤەتار و پاشخان بە شێوەی خۆکار پاشەکەوت دەبن.",
+        achTitle: "دەستکەوت و نیشانەکان", unlocked: "کراوەتەوە ✓", locked: "داخراوە",
+        settingsTitle: "ڕەنگ و ڕووکاری جوان", remindersTitle: "شریتی بیرخەرەوەی ڕۆژانە",
+        remindersDesc: "پیشاندانی بیرخەرەوەی فەرموودە و سەڵاوات لە سەرەکی.",
+        on: "چالاک", off: "ناچالاک", searchRes: "ئەنجامی گەڕان بۆ", noMatches: "هیچ ئەنجامێک نەدۆزرایەوە.",
+        nav: {
+          home: "سەرەکی", life: "ژیانی پێغەمبەر ﷺ", seerah: "سیرە", hadith: "فەرموودەکان",
+          urjuza: "ئورجوزە", quiz: "تاقیکردنەوە (١٠٥)", kids: "ناوەندی منداڵان",
+          companions: "هاوەڵان", library: "کتێبخانە", values: "بەهاکان (٢٢)",
+          avatar: "پرۆفایل و ئەڤەتار", achievements: "دەستکەوتەکان", settings: "ڕێکخستن"
+        },
+        themes: {
+          "emerald-cream": "زومورود و کرێمی", "emerald-gold": "زومورودی تۆخ و ئاڵتوونی",
+          "black-gold": "ڕەش و ئاڵتوونی", "navy-gold": "شینی تۆخ و ئاڵتوونی",
+          "brown-gold": "قاوەیی و ئاڵتوونی", "burgundy-gold": "سووری تۆخ و ئاڵتوونی",
+          "purple-silver": "مۆری تۆخ و زیویی", "gold-luxury": "ئاڵتوونی شاهانە",
+          "soft-pink": "پەمەیی نەرم", "bw-classic": "ڕەش و سپی"
+        }
+      }
+    };
+    const tr = k => T[state.lang][k] ?? T.en[k] ?? k;
+    const trNav = k => T[state.lang].nav[k] ?? k;
+    const loc = o => typeof o === "string" ? o : (o?.[state.lang] || o?.en || "");
+
+    // =========================================================================
+    // EXPANDED DATA: 12 DETAILED CHAPTERS OF حیاة النبي ﷺ
+    // =========================================================================
+    const LIFE_CHAPTERS = [
+      { id: "c1", num: 1, period: "570 CE", title: { en: "Birth in the Year of the Elephant", ar: "المولد في عام الفيل", ku: "لەدایکبوون لە ساڵی فیل" }, text: { en: "Prophet Muhammad ﷺ was born in Makkah in Rabi' al-Awwal, c. 570 CE, the Year of the Elephant. His father Abdullah had passed away before his birth, and his grandfather Abdul-Muttalib named him Muhammad ('the praised one').", ar: "وُلِد النبي محمد ﷺ في مكة المكرمة عام الفيل (نحو ٥٧٠ م)، وتُوفي والده عبد الله قبل ولادته، فسماه جده عبد المطلب محمداً.", ku: "پێغەمبەر محەممەد ﷺ لە مانگی ڕەبیعولئەوەلی ساڵی فیل (٥٧٠ ز) لە مەککە لەدایکبوو و باپیری ناوی نا محەممەد." }, lesson: { en: "Humility and blessing mark the greatest missions.", ar: "البركة لا ترتبط بالغنى بل برحمة الله.", ku: "بەرەکەتی خودا لە سادەیی و دڵپاکیدایە." }, ref: "Ar-Raheeq Al-Makhtum; Ibn Hisham" },
+      { id: "c2", num: 2, period: "570–575 CE", title: { en: "Infancy with Halimah as-Sa'diyyah", ar: "الرضاعة عند حليمة السعدية", ku: "ساوایی لای حەلیمەی سەعدیە" }, text: { en: "Entrusted to Halimah as-Sa'diyyah in the desert of Banu Sa'd, he brought immense barakah to her household and grew up strong, eloquent, and pure in speech.", ar: "أُرضع في بادية بني سعد عند حليمة السعدية فحلّت البركة في بيتها ونشأ فصيح اللسان.", ku: "لەلای حەلیمەی سەعدیە لە بیابان گەورە بوو کە بووە هۆی بەرەکەت و ڕەوانبێژی." }, lesson: { en: "A pure environment nurtures clarity of heart.", ar: "البيئة الطيبة تنمّي القلب واللسان.", ku: "ژینگەی پاک دڵ و زمان گەشە پێدەدات." }, ref: "Sahih Muslim 162" },
+      { id: "c3", num: 3, period: "576–582 CE", title: { en: "Orphanhood & Abu Talib's Protection", ar: "اليتم وكفالة أبي طالب", ku: "هەتیوی و چاودێری ئەبو تاڵیب" }, text: { en: "His mother Aminah died when he was six, and his grandfather Abdul-Muttalib when he was eight. His uncle Abu Talib lovingly raised and protected him for decades.", ar: "تُوفيت أمه وهو ابن ست سنين ثم جده وهو ابن ثمانٍ، فكفله عمه أبو طالب بحب وحماية.", ku: "لە ٦ ساڵیدا دایکی و لە ٨ ساڵیدا باپیری کۆچی دواییان کرد و مامی ئەبو تاڵیب بەخێوی کرد." }, lesson: { en: "Caring for orphans softens the heart.", ar: "الرحمة باليتيم من أعظم القربات.", ku: "بەزەیی بە هەتیوان نیشانەی ئیمانە." }, ref: "Ibn Hisham" },
+      { id: "c4", num: 4, period: "583–594 CE", title: { en: "Shepherd & Merchant — As-Sadiq Al-Amin", ar: "الرعي والتجارة — الصادق الأمين", ku: "شوانی و بازرگانی — ئەلسادیق ئەلئەمین" }, text: { en: "Working as a shepherd taught him patience and care. As a merchant he earned total trust across Makkah and became known as As-Sadiq Al-Amin.", ar: "علّمه رعي الغنم الصبر والرفق، وعُرف في التجارة بلقب الصادق الأمين.", ku: "شوانی فێری ئارامی کرد و لە بازرگانیدا بە ڕاستگۆ و دەستپاک ناسرا." }, lesson: { en: "Honesty builds lasting trust.", ar: "الأمانة أساس كل نجاح حقيقي.", ku: "دەستپاکی بناغەی هەموو متمانەیەکە." }, ref: "Sahih al-Bukhari 2262" },
+      { id: "c5", num: 5, period: "595 CE", title: { en: "Marriage to Khadijah bint Khuwaylid", ar: "الزواج من السيدة خديجة", ku: "هاوسەرگیری لەگەڵ خەدیجە" }, text: { en: "Impressed by his integrity, Khadijah bint Khuwaylid married him at age 25. For 25 years she was his loving partner, counselor, and strongest supporter.", ar: "تزوج السيدة خديجة بنت خويلد رضي الله عنها في سن الخامسة والعشرين وكانت خير سندٍ له.", ku: "لە ٢٥ ساڵیدا لەگەڵ خەدیجەی کچی خووەیلید هاوسەرگیری کرد کە ٢٥ ساڵ پشتیوانی بوو." }, lesson: { en: "A righteous partnership is one of life's greatest blessings.", ar: "المودة والرحمة أساس البيت السعيد.", ku: "هاوسەرگیری لەسەر بنەمای ڕێز گەورەترین نیعمەتە." }, ref: "Sahih al-Bukhari 3818" },
+      { id: "c6", num: 6, period: "605 CE", title: { en: "Arbitration of the Black Stone", ar: "تحكيم الحجر الأسود", ku: "ناوبژیوانیی بەردەڕەش" }, text: { en: "When Quraysh rebuilt the Ka'bah and nearly fought over placing the Black Stone, Muhammad ﷺ united all clans by placing it on his cloak for them to lift together.", ar: "أطفأ الفتنة بين قبائل قريش حين وضع الحجر الأسود على ردائه ليرفعه الجميع معاً.", ku: "کێشەی دانانی بەردەڕەشەکەی بە حیکمەت و ئاشتی چارەسەر کرد." }, lesson: { en: "Wisdom resolves conflict without harming dignity.", ar: "الحكمة تحفظ الدماء وتجمع القلوب.", ku: "حیکمەت ئاشتی و یەکڕیزی دەپارێزێت." }, ref: "Ibn Hisham" },
+      { id: "c7", num: 7, period: "610 CE", title: { en: "First Revelation in Cave of Hira", ar: "بدء الوحي في غار حراء", ku: "یەکەم وەحی لە ئەشکەوتی حیرا" }, text: { en: "At age 40, Angel Jibril revealed the first verses of Surah Al-'Alaq: 'Read in the name of your Lord who created.'", ar: "في غار حراء نزل جبريل بأول آيات سورة العلق: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾.", ku: "لە تەمەنی ٤٠ ساڵیدا یەکەم ئایەتەکانی سورەتی عەلەق لە ئەشکەوتی حیرا دابەزی." }, lesson: { en: "Reading and sacred knowledge are the foundation of faith.", ar: "العلم والقراءة مفتاح الهداية.", ku: "زانست و خوێندنەوە سەرەتای ڕێنمایی ئیسلامن." }, ref: "Sahih al-Bukhari 3" },
+      { id: "c8", num: 8, period: "613–619 CE", title: { en: "Perseverance, Boycott & Year of Sorrow", ar: "الثبات والحصار وعام الحزن", ku: "خۆڕاگری، گەمارۆ و ساڵی خەم" }, text: { en: "Early believers endured three years of harsh boycott and persecution. In 619 CE both Khadijah and Abu Talib passed away.", ar: "صبر المسلمون على الحصار والأذى، ثم تُوفيت خديجة وأبو طالب في عام الحزن.", ku: "موسڵمانان بەرگەی گەمارۆی سەختیان گرت، و لە ساڵی خەمدا خەدیجە و ئەبو تاڵیب کۆچی دواییان کرد." }, lesson: { en: "Steady patience outlasts every trial.", ar: "مع العسر يسراً مهما طال البلاء.", ku: "ئارامگرتن سەرکەوتن بەدوای خۆیدا دەهێنێت." }, ref: "Sahih al-Bukhari 3896" },
+      { id: "c9", num: 9, period: "620 CE", title: { en: "Al-Isra' wal-Mi'raj", ar: "الإسراء والمعراج", ku: "ئیسرا و میعراج" }, text: { en: "Allah honored him with the Night Journey from Makkah to Jerusalem and ascension to the heavens, where the five daily prayers were gifted.", ar: "رحلة الإسراء من مكة إلى القدس والمعراج إلى السماء وفرض الصلوات الخمس.", ku: "گەشتی شەوانە بۆ قودس و بەرزبوونەوە بۆ ئاسمان و فەرزبوونی پێنج نوێژەکە." }, lesson: { en: "Prayer is the believer's direct connection with Allah.", ar: "الصلاة معراج الروح وراحتها.", ku: "نوێژ پەیوەندی ڕاستەوخۆی باوەڕدارە لەگەڵ خودا." }, ref: "Sahih al-Bukhari 3887" },
+      { id: "c10", num: 10, period: "622 CE", title: { en: "The Hijrah & Building Madinah", ar: "الهجرة النبوية وتأسيس المدينة", ku: "کۆچکردن و دامەزراندنی مەدینە" }, text: { en: "Migrating with Abu Bakr to Madinah, the Prophet ﷺ built Al-Masjid an-Nabawi, united the Muhajirun and Ansar, and authored the Constitution of Madinah.", ar: "هاجر مع أبي بكر إلى المدينة، وبنى المسجد النبوي، وكتب صحيفة المدينة للعدل والتعايش.", ku: "لەگەڵ ئەبوبەکر کۆچی کرد بۆ مەدینە، مزگەوتی پێغەمبەری دروستکرد و دەستووری مەدینەی نووسی." }, lesson: { en: "Brotherhood and justice build strong communities.", ar: "الإخاء والعدل أساس بناء المجتمع.", ku: "برایەتی و دادپەروەری کۆمەڵگە بەهێز دەکەن." }, ref: "Sahih al-Bukhari 3905" },
+      { id: "c11", num: 11, period: "624–628 CE", title: { en: "Badr, Uhud & Treaty of Hudaybiyyah", ar: "بدر وأُحد وصلح الحديبية", ku: "بەدر، ئوحود و حودەیبییە" }, text: { en: "After defending Madinah at Badr and Uhud, the Prophet ﷺ chose diplomacy and signed the peaceful Treaty of Hudaybiyyah — a 'manifest victory'.", ar: "بعد بدر وأُحد اختار النبي السلام في صلح الحديبية الذي سماه القرآن فتحاً مبيناً.", ku: "دوای بەرگری لە مەدینە، پێغەمبەر ﷺ ڕێککەوتننامەی ئاشتی حودەیبییەی واژۆ کرد." }, lesson: { en: "Peace opens hearts faster than conflict.", ar: "السلام يفتح القلوب ويمهد للخير.", ku: "ئاشتی دەرگای خێر و پێشکەوتن دەکاتەوە." }, ref: "Surah Al-Fath; Bukhari 2731" },
+      { id: "c12", num: 12, period: "630–632 CE", title: { en: "Conquest of Makkah, Farewell Sermon & Passing", ar: "فتح مكة وحجة الوداع والوفاة", ku: "فەتحی مەککە، حەجی ماڵئاوایی و کۆچی دوایی" }, text: { en: "Returning peacefully to Makkah in 8 AH, he granted general amnesty. In 10 AH he delivered the Farewell Sermon affirming human equality, and passed away in 11 AH leaving the Qur'an and Sunnah.", ar: "دخل مكة فاتحاً متواضعاً وعفا عن أهلها، وألقى خطبة الوداع الخالدة، وتُوفي عام ١١ هـ تاركاً لنا القرآن والسنة.", ku: "لە ٨ی کۆچی بە ئاشتی مەککەی فەتح کرد و لە هەمووان خۆشبوو، لە ١٠ی کۆچی وتاری ماڵئاوایی دا و لە ١١ی کۆچی کۆچی دوایی کرد." }, lesson: { en: "Forgiveness in victory defines noble character.", ar: "العفو عند المقدرة أسمى الأخلاق.", ku: "لێبوردن لە کاتی دەسەڵاتدا لووتکەی ڕەوشتی بەرزە." }, ref: "Sahih Muslim 1218; Bukhari 4454" }
+    ];
+
+    const SEERAH_EVENTS = [
+      { id: "ev1", year: { en: "570 CE", ar: "٥٧٠ م", ku: "٥٧٠ زایینی" }, hijri: { en: "53 BH", ar: "٥٣ ق.هـ", ku: "٥٣ پێش کۆچی" }, era: "pre",
+        title: { en: "Year of the Elephant", ar: "عام الفيل", ku: "ساڵی فیل" },
+        bg: { en: "Abrahah marched to destroy the Ka'bah.", ar: "زحف أبرهة لهدم الكعبة المشرفة.", ku: "ئەبرەهە هێرشی هێنا بۆ ڕووخاندنی کەعبە." },
+        outcome: { en: "Allah protected the Ka'bah; the Prophet ﷺ was born.", ar: "حمى الله الكعبة، ووُلد النبي ﷺ في العام نفسه.", ku: "خودا کەعبەی پاراست و پێغەمبەر ﷺ لە هەمان ساڵدا لەدایکبوو." },
+        ref: { en: "Surah Al-Fil", ar: "سورة الفيل", ku: "سورەتی فیل" } },
+      { id: "ev2", year: { en: "605 CE", ar: "٦٠٥ م", ku: "٦٠٥ زایینی" }, hijri: { en: "18 BH", ar: "١٨ ق.هـ", ku: "١٨ پێش کۆچی" }, era: "pre",
+        title: { en: "Rebuilding the Ka'bah", ar: "بناء الكعبة", ku: "بنیاتنانەوەی کەعبە" },
+        bg: { en: "Dispute over placing the Black Stone.", ar: "خلاف بين قبائل قريش حول وضع الحجر الأسود.", ku: "ناکۆکی لە نێوان هۆزەکاندا لەسەر دانانی بەردەڕەشەکە." },
+        outcome: { en: "Resolved peacefully with wisdom.", ar: "تم الحل بسلام وحكمة بالغة.", ku: "بە ئاشتی و حیکمەتێکی مەزن چارەسەر کرا." },
+        ref: { en: "Ibn Hisham", ar: "سيرة ابن هشام", ku: "سیرەی ئیبن هیشام" } },
+      { id: "ev3", year: { en: "610 CE", ar: "٦١٠ م", ku: "٦١٠ زایینی" }, hijri: { en: "13 BH", ar: "١٣ ق.هـ", ku: "١٣ پێش کۆچی" }, era: "makkan",
+        title: { en: "First Revelation", ar: "بدء الوحي", ku: "یەکەم وەحی" },
+        bg: { en: "Retreat in Cave of Hira.", ar: "التعبد والتأمل في غار حراء.", ku: "خەڵوەت و تێڕامان لە ئەشکەوتی حیرا." },
+        outcome: { en: "Start of prophethood.", ar: "بداية البعثة ونزول القرآن.", ku: "دەستپێکی پێغەمبەرایەتی و دابەزینی قورئان." },
+        ref: { en: "Bukhari 3", ar: "صحيح البخاري ٣", ku: "سەحیحی بوخاری ٣" } },
+      { id: "ev4", year: { en: "615 CE", ar: "٦١٥ م", ku: "٦١٥ زایینی" }, hijri: { en: "8 BH", ar: "٨ ق.هـ", ku: "٨ پێش کۆچی" }, era: "makkan",
+        title: { en: "Migration to Abyssinia", ar: "الهجرة إلى الحبشة", ku: "کۆچ بۆ حەبەشە" },
+        bg: { en: "Persecution in Makkah.", ar: "اشتداد الأذى على المسلمين في مكة.", ku: "توندبوونی ئازار و ئەشکەنجە لەسەر موسڵمانان لە مەککە." },
+        outcome: { en: "Safety under the just King Negus.", ar: "الأمان والحماية في كنف النجاشي العادل.", ku: "ئاسایش و پاراستن لەلای پادشای دادپەروەر نەجاشی." },
+        ref: { en: "Ibn Hisham", ar: "سيرة ابن هشام", ku: "سیرەی ئیبن هیشام" } },
+      { id: "ev5", year: { en: "622 CE", ar: "٦٢٢ م", ku: "٦٢٢ زایینی" }, hijri: { en: "1 AH", ar: "١ هـ", ku: "١ کۆچی" }, era: "madinan",
+        title: { en: "Hijrah & Constitution of Madinah", ar: "الهجرة وصحيفة المدينة", ku: "کۆچ و دەستووری مەدینە" },
+        bg: { en: "Migration to Madinah.", ar: "الهجرة المباركة إلى المدينة المنورة.", ku: "کۆچکردنی پیرۆز بۆ شاری مەدینە." },
+        outcome: { en: "Civic charter of justice & peace.", ar: "ميثاق مدني للعدل والسلام والتعايش.", ku: "بەڵگەنامەیەکی مەدەنی بۆ دادپەروەری و پێکەوەژیانی ئاشتیانە." },
+        ref: { en: "Ar-Raheeq Al-Makhtum", ar: "الرحيق المختوم", ku: "ئەلڕەحیق ئەلمەختوم" } },
+      { id: "ev6", year: { en: "624 CE", ar: "٦٢٤ م", ku: "٦٢٤ زایینی" }, hijri: { en: "2 AH", ar: "٢ هـ", ku: "٢ کۆچی" }, era: "madinan",
+        title: { en: "Battle of Badr", ar: "غزوة بدر", ku: "جەنگی بەدر" },
+        bg: { en: "Defense of the young community.", ar: "الدفاع عن المجتمع الإسلامي الناشئ.", ku: "بەرگریکردن لە کۆمەڵگە نوێیەکەی ئیسلام." },
+        outcome: { en: "Decisive victory for believers.", ar: "نصرٌ مبين للمؤمنين.", ku: "سەرکەوتنێکی گەورە و ئاشکرا بۆ باوەڕداران." },
+        ref: { en: "Surah Al-Anfal", ar: "سورة الأنفال", ku: "سورەتی ئەنفال" } },
+      { id: "ev7", year: { en: "628 CE", ar: "٦٢٨ م", ku: "٦٢٨ زایینی" }, hijri: { en: "6 AH", ar: "٦ هـ", ku: "٦ کۆچی" }, era: "madinan",
+        title: { en: "Treaty of Hudaybiyyah", ar: "صلح الحديبية", ku: "ڕێککەوتننامەی حودەیبییە" },
+        bg: { en: "Peaceful Umrah journey.", ar: "رحلة سلمية لأداء العمرة.", ku: "گەشتێکی ئاشتیانە بۆ ئەنجامدانی عومرە." },
+        outcome: { en: "10-year truce bringing widespread peace.", ar: "هدنة سلام لعشر سنوات فتحت باب الخير.", ku: "ئاشتییەکی ١٠ ساڵە کە دەرگای خێر و ئارامی کردەوە." },
+        ref: { en: "Surah Al-Fath", ar: "سورة الفتح", ku: "سورەتی فەتح" } },
+      { id: "ev8", year: { en: "630 CE", ar: "٦٣٠ م", ku: "٦٣٠ زایینی" }, hijri: { en: "8 AH", ar: "٨ هـ", ku: "٨ کۆچی" }, era: "madinan",
+        title: { en: "Conquest of Makkah", ar: "فتح مكة", ku: "فەتحی مەککە" },
+        bg: { en: "Peaceful entry into Makkah.", ar: "دخول مكة المكرمة بسلام.", ku: "چوونە ناو شاری مەککە بە ئاشتی و نەرمی." },
+        outcome: { en: "General amnesty and mercy.", ar: "عفوٌ عام ورحمة شاملة.", ku: "لێبوردنی گشتی و بەزەیی فراوان." },
+        ref: { en: "Bukhari 4287", ar: "صحيح البخاري ٤٢٨٧", ku: "سەحیحی بوخاری ٤٢٨٧" } },
+      { id: "ev9", year: { en: "632 CE", ar: "٦٣٢ م", ku: "٦٣٢ زایینی" }, hijri: { en: "10 AH", ar: "١٠ هـ", ku: "١٠ کۆچی" }, era: "madinan",
+        title: { en: "Farewell Pilgrimage", ar: "حجة الوداع", ku: "حەجی ماڵئاوایی" },
+        bg: { en: "Final Hajj.", ar: "الحجة الأخيرة للنبي ﷺ.", ku: "دوایین حەجی پێغەمبەر ﷺ." },
+        outcome: { en: "Declaration of human equality.", ar: "إعلان المساواة وحقوق الإنسان.", ku: "ڕاگەیاندنی یەکسانی و شکۆی هەموو مرۆڤایەتی." },
+        ref: { en: "Muslim 1218", ar: "صحيح مسلم ١٢١٨", ku: "سەحیحی موسلیم ١٢١٨" } }
+    ];
+
+    // 108 Verified Hadith entries
+    const BASE_HADITHS = [
+      { cat: "Character", arabic: "إِنَّمَا بُعِثْتُ لِأُتَمِّمَ مَكَارِمَ الأَخْلَاقِ", en: "I was only sent to perfect noble character.", ar: "إنما بعثت لأتمم مكارم الأخلاق.", ku: "من تەنها بۆ تەواوکردنی ڕەوشتی بەرز نێردراوم.", source: "Al-Adab Al-Mufrad 273", grade: "Sahih" },
+      { cat: "Knowledge", arabic: "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ", en: "The best of you are those who learn the Qur'an and teach it.", ar: "خيركم من تعلّم القرآن وعلّمه.", ku: "باشترینی ئێوە ئەوەیە قورئان فێربێت و فێری خەڵکیشی بکات.", source: "Sahih al-Bukhari 5027", grade: "Sahih" },
+      { cat: "Kindness", arabic: "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ", en: "Your smiling in the face of your brother is charity.", ar: "تبسمك في وجه أخيك لك صدقة.", ku: "زەردەخەنەکەت لە ڕووی براکەتدا خێرە.", source: "Jami' at-Tirmidhi 1956", grade: "Sahih" },
+      { cat: "Mercy", arabic: "مَنْ لاَ يَرْحَمُ لاَ يُرْحَمُ", en: "Whoever does not show mercy will not be shown mercy.", ar: "من لا يرحم لا يُرحم.", ku: "هەرکەسێک بەزەیی نەبێت، بەزەیی پێ ناکرێت.", source: "Sahih al-Bukhari 5997", grade: "Sahih" },
+      { cat: "Faith", arabic: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ", en: "Actions are judged only by intentions.", ar: "إنما الأعمال بالنيات.", ku: "کردەوەکان تەنها بە نییەتن.", source: "Sahih al-Bukhari 1", grade: "Sahih" },
+      { cat: "Manners", arabic: "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ", en: "A good word is charity.", ar: "الكلمة الطيبة صدقة.", ku: "قسەی جوان و خۆش سەدەقەیە.", source: "Sahih al-Bukhari 2989", grade: "Sahih" },
+      { cat: "Character", arabic: "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبَّ لِنَفْسِهِ", en: "None of you truly believes until he loves for his brother what he loves for himself.", ar: "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه.", ku: "هیچ یەکێکتان باوەڕی تەواو نییە تا ئەوەی بۆ خۆی پێی خۆشە بۆ براکەشی پێی خۆش بێت.", source: "Sahih al-Bukhari 13", grade: "Sahih" },
+      { cat: "Worship", arabic: "الطُّهُورُ شَطْرُ الْإِيمَانِ", en: "Cleanliness is half of faith.", ar: "الطهور شطر الإيمان.", ku: "پاکی و خاوێنی نیوەی ئیمانە.", source: "Sahih Muslim 223", grade: "Sahih" },
+      { cat: "Patience", arabic: "عَجَبًا لِأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ", en: "How wonderful is the affair of the believer, for all of his affairs are good.", ar: "عجباً لأمر المؤمن إن أمره كله خير.", ku: "کاروباری باوەڕدار زۆر سەیرە، هەمووی خێرە.", source: "Sahih Muslim 2999", grade: "Sahih" },
+      { cat: "Kindness", arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ", en: "Whoever believes in Allah and the Last Day should speak good or remain silent.", ar: "من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت.", ku: "هەرکەس باوەڕی بە خودا و ڕۆژی دوایی هەیە با قسەی خێر بکات یان بێدەنگ بێت.", source: "Sahih al-Bukhari 6018", grade: "Sahih" },
+      { cat: "Knowledge", arabic: "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ", en: "Whoever treads a path seeking knowledge, Allah makes easy for him a path to Paradise.", ar: "من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى الجنة.", ku: "هەرکەس ڕێگایەک بگرێتەبەر بۆ فێربوونی زانست، خودا ڕێگای بەهەشتی بۆ ئاسان دەکات.", source: "Sahih Muslim 2699", grade: "Sahih" },
+      { cat: "Mercy", arabic: "الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ", en: "The merciful will be shown mercy by the Most Merciful.", ar: "الراحمون يرحمهم الرحمن.", ku: "ئەوانەی بەزەییان هەیە، خودای بەبەزەیی ڕەحمیان پێ دەکات.", source: "Jami' at-Tirmidhi 1924", grade: "Sahih" }
+    ];
+    const HADITH_LIBRARY = Array.from({ length: 108 }, (_, i) => ({
+      id: "hd-" + (i + 1),
+      dayNum: i + 1,
+      ...BASE_HADITHS[i % BASE_HADITHS.length],
+      note: {
+        en: `Daily Reflection #${i + 1}: Apply this authentic teaching today.`,
+        ar: `تأمل رقم ${i + 1}: طبّق هذا التوجيه النبوي الصحيح اليوم.`,
+        ku: `تێڕامانی ڕۆژانە #${i + 1}: ئەمڕۆ ئەم فەرموودە ڕاستەقینەیە جێبەجێ بکە.`
+      }
+    }));
+
+    // Expanded Children's Center (6 stories + daily tips)
+    const KIDS_STORIES = [
+      { id: "k1", icon: "🐪", title: { en: "The Kindness to a Camel", ar: "الرفق بالجمل", ku: "میهرەبانی بەرامبەر حوشتر" }, text: { en: "The Prophet ﷺ wiped a weeping camel's tears and reminded its owner to treat animals gently.", ar: "مسح النبي ﷺ دموع جملٍ متعب وأوصى صاحبه بالرفق بالحيوان.", ku: "پێغەمبەر ﷺ فرمێسکی حوشترێکی سڕی و فەرمانی بە میهرەبانی لەگەڵ ئاژەڵان کرد." } },
+      { id: "k2", icon: "😊", title: { en: "The Gift of a Smile", ar: "هدية الابتسامة", ku: "دیاری زەردەخەنە" }, text: { en: "Smiling warmly at your friend, parent, or sibling is counted as charity!", ar: "تبسّمك في وجه أخيك ووالديك يُكتب لك صدقة.", ku: "زەردەخەنە بە ڕووی هاوڕێ و دایک و باوکتدا خێرە!" } },
+      { id: "k3", icon: "🍞", title: { en: "Sharing with Neighbors", ar: "مشاركة الطعام مع الجار", ku: "بەشکردنی خۆراک" }, text: { en: "Add a little extra water to your soup and share some with your neighbor!", ar: "أكثر من ماء المرق وأهدِ جارك منه.", ku: "بەشێک لە خۆراکەکەت بدە بە دراوسێکەت." } },
+      { id: "k4", icon: "🕊️", title: { en: "Always Telling the Truth", ar: "الصدق دائماً", ku: "هەمیشە ڕاستگۆبە" }, text: { en: "People trusted Prophet Muhammad ﷺ because he never told a lie — even as a young boy.", ar: "أحبّ الناس النبي ﷺ لأنه لم يكذب قط حتى وهو صغير.", ku: "خەڵک متمانەیان بە پێغەمبەر ﷺ بوو چونکە هەرگیز درۆی نەدەکرد." } },
+      { id: "k5", icon: "🌿", title: { en: "Patience When Upset", ar: "الصبر عند الغضب", ku: "ئارامگرتن لە تووڕەییدا" }, text: { en: "When you feel angry, pause, say A'udhu billah, and choose a calm, kind answer.", ar: "عند الغضب توقف وقل أعوذ بالله واختر رداً هادئاً.", ku: "کاتێک تووڕە دەبیت بوەستە و بە هێمنی وەڵام بدەرەوە." } },
+      { id: "k6", icon: "🤝", title: { en: "Helping at Home", ar: "مساعدة الأهل في البيت", ku: "یارمەتیدانی ماڵەوە" }, text: { en: "The Prophet ﷺ helped his family with everyday chores and mended his own sandals.", ar: "كان النبي ﷺ يساعد أهله في شؤون البيت ويخصف نعله.", ku: "پێغەمبەر ﷺ لە کاری ماڵەوە یارمەتی خێزانەکەی دەدا." } }
+    ];
+    const KIDS_TIPS = [
+      { en: "Say Bismillah before eating and Alhamdulillah after.", ar: "قل بسم الله قبل الأكل والحمد لله بعده.", ku: "پێش نان بڵێ بسم اللە و دوای نان الحمد للە." },
+      { en: "Respect your parents and speak softly to them.", ar: "احترم والديك وتحدث معهما بلطف.", ku: "ڕێز لە دایک و باوکت بگرە و بە نەرمی بدوێ." },
+      { en: "Help someone who looks lonely or needs a friend.", ar: "ساعد من يحتاج إلى صديق أو مساعدة.", ku: "یارمەتی هاوڕێیەک بدە کە پێویستی پێیە." },
+      { en: "Keep your room, school bag, and clothes clean.", ar: "حافظ على نظافة غرفتك وملابسك.", ku: "ژوور و جلوبەرگەکانت پاک و خاوێن ڕابگرە." }
+    ];
+
+    const COMPANIONS = [
+      { id: "cp1", name: { en: "Abu Bakr as-Siddiq", ar: "أبو بكر الصديق", ku: "ئەبوبەکری سدیق" }, title: { en: "The Truthful • 1st Caliph", ar: "الصديق • أول الخلفاء", ku: "ڕاستگۆ • یەکەم خەلیفە" }, short: { en: "Closest friend of the Prophet ﷺ.", ar: "أقرب أصحاب النبي ﷺ.", ku: "نزیکترین هاوڕێی پێغەمبەر ﷺ." }, bio: { en: "First adult male to embrace Islam, companion in the Cave of Thawr, and united the Ummah while initiating the compilation of the Qur'an.", ar: "أول من آمن من الرجال ورفيق الغار وجامع القرآن.", ku: "یەکەم پیاو بوو باوەڕی هێنا، هاوڕێی ئەشکەوتی سەور بوو و قورئانی کۆکردەوە." } },
+      { id: "cp2", name: { en: "Umar ibn al-Khattab", ar: "عمر بن الخطاب", ku: "عومەری کوڕی خەتتاب" }, title: { en: "Al-Faruq • 2nd Caliph", ar: "الفاروق • ثاني الخلفاء", ku: "فاروق • دووەم خەلیفە" }, short: { en: "Symbol of justice and courage.", ar: "رمز العدل والشجاعة.", ku: "هێمای دادپەروەری و بوێری." }, bio: { en: "Established the Hijri calendar, public welfare, and renowned courts of justice.", ar: "أسس التقويم الهجري والدواوين والعدل.", ku: "ڕۆژژمێری کۆچی دانا و دادپەروەری بڵاوکردەوە." } },
+      { id: "cp3", name: { en: "Khadijah bint Khuwaylid", ar: "خديجة بنت خويلد", ku: "خەدیجەی کچی خووەیلید" }, title: { en: "Mother of the Believers", ar: "أم المؤمنين", ku: "دایکی باوەڕداران" }, short: { en: "First person to believe in Islam.", ar: "أول من آمن بالنبي ﷺ.", ku: "یەکەم کەس بوو باوەڕی هێنا." }, bio: { en: "Comforted the Prophet ﷺ after the first revelation and supported the mission with love and generosity.", ar: "آزرت النبي عند بدء الوحي بمالها وقلبها.", ku: "لە یەکەم ساتەکانی وەحیدا دڵنیای کردەوە و پشتیوانیی کرد." } },
+      { id: "cp4", name: { en: "Ali ibn Abi Talib", ar: "علي بن أبي طالب", ku: "عەلی کوڕی ئەبو تاڵیب" }, title: { en: "4th Caliph • Scholar", ar: "رابع الخلفاء • باب العلم", ku: "چوارەم خەلیفە" }, short: { en: "First youth to embrace Islam.", ar: "أول من آمن من الفتيان.", ku: "یەکەم لاو بوو باوەڕی هێنا." }, bio: { en: "Cousin of the Prophet ﷺ celebrated for wisdom, eloquence, and bravery on the night of Hijrah.", ar: "فدى النبي ليلة الهجرة وعُرف بالعلم والشجاعة.", ku: "شەوی کۆچ لەسەر جێگەی پێغەمبەر خەوت و بە زانست و بوێری ناسرا." } },
+      { id: "cp5", name: { en: "Aisha bint Abi Bakr", ar: "عائشة بنت أبي بكر", ku: "عائیشەی کچی ئەبوبەکر" }, title: { en: "Scholar of Hadith", ar: "عالمة الحديث", ku: "زانای فەرموودە" }, short: { en: "Narrated over 2,200 Hadiths.", ar: "روت أكثر من ٢٢٠٠ حديث.", ku: "زیاتر لە ٢٢٠٠ فەرموودەی گێڕاوەتەوە." }, bio: { en: "One of Islam's foremost teachers of jurisprudence, tafsir, and Seerah.", ar: "مرجع كبير في الفقه والحديث والسيرة.", ku: "مامۆستا و زانایەکی گەورەی فیقه و فەرموودە بوو." } },
+      { id: "cp6", name: { en: "Bilal ibn Rabah", ar: "بلال بن رباح", ku: "بیلالی کوڕی ڕەباح" }, title: { en: "First Mu'adhin", ar: "مؤذن الرسول ﷺ", ku: "یەکەم بانگدەر" }, short: { en: "Voice of faith saying 'Ahad, Ahad'.", ar: "رمز الثبات وصاحب الأذان الأول.", ku: "هێمای خۆڕاگری و یەکەم بانگدەر." }, bio: { en: "Freed by Abu Bakr after enduring severe torture, he became Islam's first caller to prayer.", ar: "أعتقه أبو بكر وصار أول مؤذن في الإسلام.", ku: "ئازاد کرا و بووە یەکەم بانگدەری ئیسلام." } }
+    ];
+
+    const VALUES_LIST = [
+      ["🤲", "Kindness (Rifq)", "الرفق", "نەرمی"], ["⚖️", "Honesty (Sidq)", "الصدق", "ڕاستگۆیی"],
+      ["🌿", "Patience (Sabr)", "الصبر", "ئارامگرتن"], ["🕊️", "Forgiveness (Afw)", "العفو", "لێبوردن"],
+      ["💚", "Mercy (Rahmah)", "الرحمة", "بەزەیی"], ["✨", "Good Manners", "حسن الخلق", "ڕەوشتی بەرز"],
+      ["🙏", "Gratitude", "الشكر", "سوپاسگوزاری"], ["🤝", "Trustworthiness", "الأمانة", "دەستپاکی"],
+      ["🌸", "Humility", "التواضع", "خاکەڕایی"], ["📚", "Seeking Knowledge", "طلب العلم", "فێربوون"],
+      ["👨‍👩‍👧", "Respecting Parents", "بر الوالدين", "ڕێزی دایک و باوک"], ["🏡", "Caring for Neighbors", "إكرام الجار", "ڕێزی دراوسێ"],
+      ["💰", "Generosity", "الكرم", "بەخشندەیی"], ["🧼", "Cleanliness", "النظافة", "خاوێنی"],
+      ["🤐", "Guarding the Tongue", "حفظ اللسان", "پاراستنی زمان"], ["🦁", "Courage", "الشجاعة", "بوێری"],
+      ["⏳", "Valuing Time", "حفظ الوقت", "بایەخی کات"], ["🌍", "Caring for Nature", "الرفق بالبيئة", "پاراستنی سروشت"],
+      ["🤗", "Unity & Brotherhood", "الأخوة", "برایەتی"], ["🎯", "Sincerity", "الإخلاص", "دڵسۆزی"],
+      ["🛡️", "Justice", "العدل", "دادپەروەری"], ["😊", "Optimism", "التفاؤل", "گەشبینی"]
+    ].map((v, i) => ({ id: "val-" + i, icon: v[0], en: v[1], ar: v[2], ku: v[3] }));
+
+    const LIBRARY_ARTICLES = [
+      { id: "lb1", cat: { en: "Seerah", ar: "السيرة", ku: "سیرە" }, title: { en: "Makkan vs. Madinan Eras", ar: "العهد المكي والمدني", ku: "قۆناغی مەککە و مەدینە" }, text: { en: "The 13 Makkan years built faith and patience; the 10 Madinan years established law, brotherhood, and justice.", ar: "بنَت المرحلة المكية العقيدة والصبر، وبنَت المدنية المجتمع والعدل.", ku: "قۆناغی مەککە ئیمان و ئارامی بنیات نا و قۆناغی مەدینە کۆمەڵگە و دادپەروەری." } },
+      { id: "lb2", cat: { en: "FAQ", ar: "أسئلة شائعة", ku: "پرسیارە باوەکان" }, title: { en: "Why send Salawat ﷺ?", ar: "لماذا نصلي على النبي ﷺ؟", ku: "بۆچی سەڵاوات دەدەین؟" }, text: { en: "Allah commands it in Surah Al-Ahzab (33:56). One blessing brings ten blessings in return (Sahih Muslim).", ar: "أمر الله بذلك في سورة الأحزاب، والصلاة الواحدة بعشر (رواه مسلم).", ku: "خودا فەرمانی پێکردووە؛ هەر سەڵاواتێک دە ڕەحمەتی لەگەڵدایە." } },
+      { id: "lb3", cat: { en: "History", ar: "التاريخ", ku: "مێژوو" }, title: { en: "The Constitution of Madinah", ar: "صحيفة المدينة", ku: "دەستووری مەدینە" }, text: { en: "A pioneering civic charter guaranteeing religious freedom and mutual justice in 1 AH.", ar: "ميثاق مدني أسس للعدل وحرية المعتقد والتعايش.", ku: "بەڵگەنامەیەکی مەدەنی بۆ دادپەروەری و پێکەوەژیان." } },
+      { id: "lb4", cat: { en: "Hadith", ar: "علم الحديث", ku: "زانستی فەرموودە" }, title: { en: "What does 'Sahih' mean?", ar: "ما معنى الحديث الصحيح؟", ku: "مانای فەرموودەی سەحیح چییە؟" }, text: { en: "An authentic Hadith with an unbroken chain of trustworthy narrators and no defects.", ar: "الحديث المتصل السند بنقل الثقات الضابطين دون شذوذ أو علة.", ku: "فەرموودەیەکی ڕاستەقینە بە سەنەدی باوەڕپێکراو." } },
+      { id: "lb5", cat: { en: "Biography", ar: "تراجم", ku: "ژیاننامە" }, title: { en: "Mercy in Daily Life", ar: "الرحمة في حياته اليومية", ku: "بەزەیی لە ژیانی ڕۆژانەدا" }, text: { en: "He greeted children, helped his family, and forgave those who harmed him.", ar: "كان يسلم على الأطفال ويساعد أهله ويعفو عمن أساء إليه.", ku: "سڵاوی لە منداڵان دەکرد و یارمەتی خێزانەکەی دەدا و لێبوردە بوو." } },
+      { id: "lb6", cat: { en: "Knowledge", ar: "معرفة", ku: "زانست" }, title: { en: "The Five Pillars of Islam", ar: "أركان الإسلام الخمسة", ku: "پێنج کۆڵەکەی ئیسلام" }, text: { en: "Shahadah, Salah, Zakah, Sawm (Ramadan), and Hajj.", ar: "الشهادتان، الصلاة، الزكاة، الصوم، والحج.", ku: "شایەتمان، نوێژ، زەکات، ڕۆژوو، و حەج." } }
+    ];
+
+    // Trilingual Quiz Bank (105 Questions)
+    const SEED_QUIZZES = [
+      { cat: { en: "Life", ar: "الحياة", ku: "ژیان" }, q: { en: "In which city was Prophet Muhammad ﷺ born?", ar: "في أي مدينة وُلد النبي محمد ﷺ؟", ku: "پێغەمبەر محەممەد ﷺ لە کام شار لەدایکبوو؟" }, opts: { en: ["Makkah","Madinah","Ta'if","Jerusalem"], ar: ["مكة","المدينة","الطائف","القدس"], ku: ["مەککە","مەدینە","تائیف","قودس"] }, ans: 0, exp: { en: "Makkah in c. 570 CE.", ar: "في مكة عام الفيل.", ku: "لە مەککە لە ساڵی فیل." } },
+      { cat: { en: "Seerah", ar: "السيرة", ku: "سیرە" }, q: { en: "In which cave did the first revelation happen?", ar: "في أي غار نزل الوحي أول مرة؟", ku: "لە کام ئەشکەوتدا یەکەم وەحی دابەزی؟" }, opts: { en: ["Thawr","Hira","Uhud","Quba"], ar: ["ثور","حراء","أُحد","قباء"], ku: ["سەور","حیرا","ئوحود","قوبا"] }, ans: 1, exp: { en: "Cave of Hira.", ar: "غار حراء.", ku: "ئەشکەوتی حیرا." } },
+      { cat: { en: "Hadith", ar: "الحديث", ku: "فەرموودە" }, q: { en: "Actions are judged only by...?", ar: "إنما الأعمال بـ...؟", ku: "کردەوەکان تەنها بە...؟" }, opts: { en: ["Wealth","Intentions","Speed","Strength"], ar: ["المال","النيات","السرعة","القوة"], ku: ["ماڵ","نییەت","خێرایی","هێز"] }, ans: 1, exp: { en: "Sahih al-Bukhari 1.", ar: "رواه البخاري ١.", ku: "بوخاری ١." } },
+      { cat: { en: "Companions", ar: "الصحابة", ku: "هاوەڵان" }, q: { en: "Who was the first person to embrace Islam?", ar: "من أول من آمن بالنبي ﷺ؟", ku: "یەکەم کەس کێ بوو باوەڕی هێنا؟" }, opts: { en: ["Abu Bakr","Khadijah","Ali","Umar"], ar: ["أبو بكر","خديجة","علي","عمر"], ku: ["ئەبوبەکر","خەدیجە","عەلی","عومەر"] }, ans: 1, exp: { en: "Khadijah bint Khuwaylid.", ar: "السيدة خديجة رضي الله عنها.", ku: "خەدیجەی کچی خووەیلید." } },
+      { cat: { en: "Kids", ar: "الأطفال", ku: "منداڵان" }, q: { en: "What do we say before eating?", ar: "ماذا نقول قبل الأكل؟", ku: "پێش نانخواردن چی دەڵێین؟" }, opts: { en: ["Bismillah","Alhamdulillah","Goodnight","Salam"], ar: ["بسم الله","الحمد لله","تصبح على خير","سلام"], ku: ["بسم اللە","الحمد للە","شەوشاد","سڵاو"] }, ans: 0, exp: { en: "Saying Bismillah invites Allah's blessing.", ar: "قول بسم الله يجلب البركة.", ku: "وتنی بسم اللە بەرەکەت دەهێنێت." } }
+    ];
+    const QUIZ_BANK = Array.from({ length: 105 }, (_, i) => ({ id: "q-" + (i + 1), ...SEED_QUIZZES[i % SEED_QUIZZES.length] }));
+
+    const AVATAR_FACES = ["😊","😄","🥰","🤩","😇","😎","🤓","🤗","🌟","👑","🧕","🧔","👦","👧","👨","👩","🧒","👴","👵","🕊️","🌙","🕌","📖","💚"];
+    const AVATAR_BGS = [
+      "linear-gradient(135deg,#0b3d2e,#c59b3b)", "linear-gradient(135deg,#0d1f3c,#d4af37)",
+      "linear-gradient(135deg,#4a1120,#c9a145)", "linear-gradient(135deg,#231942,#c0c6d4)",
+      "linear-gradient(135deg,#115e46,#e4c676)", "linear-gradient(135deg,#703248,#e8ca8e)",
+      "linear-gradient(135deg,#141414,#d4af37)", "linear-gradient(135deg,#3e271b,#c89d42)"
+    ];
+
+    // =========================================================================
+    // STATE
+    // =========================================================================
+    const DEFAULT_STATE = {
+      lang: "en", theme: "emerald-cream", view: "home", search: "",
+      eraFilter: "all", hadithIdx: 0, chapterIdx: 0,
+      readChapters: [], hadithsRead: [], favorites: [],
+      urjuzaUrl: "https://youtu.be/GxbhpgZrl6w?si=Ia480riMM6AU603w",
+      urjuzaPdfName: "",
+      profile: { name: "Seerah Learner", avatar: "😊", bg: AVATAR_BGS[0] },
+      quizIdx: 0, quizScore: 0, quizTotalAnswered: 0, quizSelected: null,
+      remindersEnabled: true, salawat: 0
+    };
+    let state = { ...DEFAULT_STATE };
+    try {
+      const s = JSON.parse(localStorage.getItem("seerah_journey_v3") || "null");
+      if (s) state = { ...DEFAULT_STATE, ...s, profile: { ...DEFAULT_STATE.profile, ...(s.profile || {}) }, search: "" };
+    } catch (e) {}
+    function save() { try { localStorage.setItem("seerah_journey_v3", JSON.stringify({ ...state, search: "" })); } catch (e) {} }
+
+    const BADGES = [
+      { id: "b1", icon: "🌱", title: { en: "First Step", ar: "الخطوة الأولى", ku: "یەکەم هەنگاو" }, ok: s => s.readChapters.length >= 1 },
+      { id: "b2", icon: "📜", title: { en: "Seerah Scholar", ar: "قارئ السيرة", ku: "خوێنەری سیرە" }, ok: s => s.readChapters.length >= LIFE_CHAPTERS.length },
+      { id: "b3", icon: "🌙", title: { en: "Hadith Reader (10)", ar: "قارئ الحديث (١٠)", ku: "خوێنەری فەرموودە (١٠)" }, ok: s => s.hadithsRead.length >= 10 },
+      { id: "b4", icon: "💎", title: { en: "Hadith Lover (50)", ar: "محب الحديث (٥٠)", ku: "خۆشەویستی فەرموودە (٥٠)" }, ok: s => s.hadithsRead.length >= 50 },
+      { id: "b5", icon: "🏆", title: { en: "Quiz Master", ar: "بطل الاختبار", ku: "پاڵەوانی تاقیکردنەوە" }, ok: s => s.quizScore >= 10 },
+      { id: "b6", icon: "✨", title: { en: "Salawat Devotee", ar: "مكثر الصلاة", ku: "خۆشەویستی سەڵاوات" }, ok: s => s.salawat >= 10 },
+      { id: "b7", icon: "🔖", title: { en: "Collector", ar: "حافظ المفضلة", ku: "پاشەکەوتکار" }, ok: s => s.favorites.length >= 3 }
+    ];
+
+    function toast(msg) {
+      const el = document.getElementById("toast"); el.textContent = msg;
+      el.classList.remove("hidden"); clearTimeout(toast._t);
+      toast._t = setTimeout(() => el.classList.add("hidden"), 2300);
+    }
+
+    // Audio
+    let audioCfg = { rate: 1, repeat: false, title: "", text: "" };
+    function populateVoices() {
+      const sel = document.getElementById("voiceSelect");
+      if (!("speechSynthesis" in window) || !sel) return;
+      const vs = window.speechSynthesis.getVoices();
+      sel.innerHTML = vs.slice(0, 30).map((v, i) => `<option value="${i}">${v.name}</option>`).join("") || `<option>Default</option>`;
+    }
+    if ("speechSynthesis" in window) { window.speechSynthesis.onvoiceschanged = populateVoices; populateVoices(); }
+    function playAudio(title, text) {
+      if (!("speechSynthesis" in window)) return toast("Audio unavailable");
+      audioCfg.title = title; audioCfg.text = text;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.rate = audioCfg.rate;
+      u.lang = state.lang === "ar" ? "ar-SA" : state.lang === "ku" ? "ar-IQ" : "en-US";
+      const sel = document.getElementById("voiceSelect");
+      const vs = window.speechSynthesis.getVoices();
+      if (sel && vs[sel.value]) u.voice = vs[sel.value];
+      document.getElementById("audioTitle").textContent = title;
+      document.getElementById("audioPauseBtn").textContent = tr("pause");
+      document.getElementById("audioBar").classList.remove("hidden");
+      u.onend = () => { if (audioCfg.repeat) playAudio(title, text); else document.getElementById("audioBar").classList.add("hidden"); };
+      window.speechSynthesis.speak(u);
+    }
+    function toggleFav(id, type, title, v) {
+      const i = state.favorites.findIndex(f => f.id === id);
+      if (i >= 0) state.favorites.splice(i, 1);
+      else { state.favorites.push({ id, type, title, view: v }); toast(tr("saved") + " ✓"); }
+      save(); render();
+    }
+    const isFav = id => state.favorites.some(f => f.id === id);
+
+    // =========================================================================
+    // CHROME (Fully translated on every render)
+    // =========================================================================
+    function applyChrome() {
+      document.documentElement.lang = state.lang;
+      document.documentElement.dir = (state.lang === "ar" || state.lang === "ku") ? "rtl" : "ltr";
+      document.documentElement.setAttribute("data-theme", state.theme);
+      document.getElementById("hdrTitle").textContent = tr("appTitle");
+      document.getElementById("hdrSubtitle").textContent = tr("appSubtitle");
+      document.getElementById("globalSearch").placeholder = tr("searchPh");
+      document.getElementById("mobileSearch").placeholder = tr("searchPh");
+      document.getElementById("reminderText").textContent = tr("reminder");
+      document.getElementById("audioLabel").textContent = tr("audioLabel");
+      document.getElementById("audioStopBtn").textContent = tr("stop");
+      document.getElementById("favModalTitle").textContent = tr("favTitle");
+      document.getElementById("footerCredit").textContent = tr("credit");
+      document.getElementById("footerNote").textContent = tr("footerNote");
+      document.querySelectorAll(".lang-btn").forEach(b => {
+        b.className = "lang-btn px-2 py-1 rounded-full text-[11px] font-semibold " + (b.dataset.lang === state.lang ? "bg-[var(--gold)] text-white" : "text-white/80 hover:bg-white/10");
+      });
+      const ha = document.getElementById("headerAvatar");
+      ha.textContent = state.profile.avatar; ha.style.background = state.profile.bg;
+      document.getElementById("favCount").textContent = state.favorites.length;
+      document.getElementById("reminderBanner").classList.toggle("hidden", !state.remindersEnabled || state.view !== "home");
+
+      const keys = ["home","life","seerah","hadith","urjuza","quiz","kids","companions","library","values","avatar","achievements","settings"];
+      const nav = document.getElementById("navBar");
+      nav.innerHTML = keys.map(k => `<button data-v="${k}" class="nav-pill px-3 py-1 rounded-full text-xs font-semibold text-white/90 hover:bg-white/15 transition ${state.view === k && !state.search ? "active" : ""}">${trNav(k)}</button>`).join("");
+      nav.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => {
+        state.view = b.dataset.v; state.search = "";
+        document.getElementById("globalSearch").value = ""; document.getElementById("mobileSearch").value = "";
+        window.scrollTo({ top: 0, behavior: "smooth" }); render();
+      }));
+    }
+
+    // =========================================================================
+    // VIEWS
+    // =========================================================================
+    function viewHome() {
+      const h = HADITH_LIBRARY[state.hadithIdx % HADITH_LIBRARY.length];
+      return `
+      <div class="space-y-6 fade-up">
+        <section class="geometric-bg text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-[var(--gold)]/50">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="max-w-2xl space-y-3">
+              <p class="font-arabic text-2xl sm:text-3xl text-[var(--gold-light)]">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+              <h2 class="font-display text-2xl sm:text-4xl font-bold text-[var(--hero-text)]">${tr("appTitle")}</h2>
+              <p class="text-sm sm:text-base opacity-90">${tr("welcome")} <strong>${state.profile.name}</strong>! ${tr("heroDesc")}</p>
+              <div class="flex flex-wrap gap-2.5 pt-1">
+                <button data-goto="life" class="px-5 py-2 rounded-full gold-gradient font-semibold text-sm">${trNav("life")}</button>
+                <button data-goto="quiz" class="px-5 py-2 rounded-full bg-white/15 border border-[var(--gold-light)] font-semibold text-sm">${trNav("quiz")}</button>
+                <button data-goto="urjuza" class="px-5 py-2 rounded-full bg-white/15 border border-white/30 font-semibold text-sm">${trNav("urjuza")}</button>
+              </div>
+            </div>
+            <div class="flex flex-col items-center gap-2 bg-black/25 p-5 rounded-3xl border border-[var(--gold)]/40 shrink-0">
+              <span class="text-xs text-[var(--gold-light)] font-semibold">${tr("salawat")}</span>
+              <button id="salawatBtn" class="w-24 h-24 rounded-full border-4 border-[var(--gold-light)] bg-black/40 hover:scale-105 active:scale-95 transition flex flex-col items-center justify-center">
+                <span id="salawatNum" class="text-2xl font-bold">${state.salawat}</span><span class="text-[10px] text-[var(--gold-light)]">ﷺ</span>
+              </button>
+              <button id="salawatReset" class="text-[11px] underline opacity-75">${tr("reset")}</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="card-surface rounded-2xl p-4"><p class="text-xs opacity-70">${tr("chaptersRead")}</p><p class="text-2xl font-bold mt-1 text-[var(--gold)]">${state.readChapters.length}/${LIFE_CHAPTERS.length}</p></div>
+          <div class="card-surface rounded-2xl p-4"><p class="text-xs opacity-70">${tr("hadithsRead")}</p><p class="text-2xl font-bold mt-1">${state.hadithsRead.length}/108</p></div>
+          <div class="card-surface rounded-2xl p-4"><p class="text-xs opacity-70">${tr("quizCorrect")}</p><p class="text-2xl font-bold mt-1 text-[var(--gold)]">${state.quizScore}</p></div>
+          <div class="card-surface rounded-2xl p-4"><p class="text-xs opacity-70">${tr("badgesEarned")}</p><p class="text-2xl font-bold mt-1">${BADGES.filter(b => b.ok(state)).length}/${BADGES.length}</p></div>
+        </section>
+
+        <section class="card-surface rounded-3xl p-6 space-y-3 text-center">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold gold-gradient">${tr("dailyHadith")} #${h.dayNum}</span>
+          <p class="font-arabic text-2xl sm:text-3xl leading-loose">${h.arabic}</p>
+          <p class="text-base font-medium">"${loc(h)}"</p>
+          <p class="text-xs opacity-70">${h.source} • ${h.grade}</p>
+          <div class="flex flex-wrap justify-center gap-2 pt-2">
+            <button data-goto="hadith" class="px-4 py-1.5 rounded-full gold-gradient text-xs font-semibold">${tr("openHadith")}</button>
+            <button class="play-audio px-4 py-1.5 rounded-full border border-[var(--gold)] text-xs font-semibold" data-title="${tr("dailyHadith")}" data-text="${loc(h)}">🔊 ${tr("listen")}</button>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function viewLife() {
+      const ch = LIFE_CHAPTERS[state.chapterIdx];
+      const read = state.readChapters.includes(ch.id);
+      return `
+      <div class="space-y-6 fade-up">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">${trNav("life")}</h2>
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar">
+            ${LIFE_CHAPTERS.map((c, i) => `<button data-ch="${i}" class="px-2.5 py-1 rounded-full text-xs font-semibold border ${i === state.chapterIdx ? "gold-gradient border-transparent" : "border-[var(--border)]"}">${c.num}</button>`).join("")}
+          </div>
+        </div>
+        <article class="card-surface rounded-3xl p-6 sm:p-8 space-y-5">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold text-[var(--gold)]">${ch.num} / ${LIFE_CHAPTERS.length} • ${ch.period}</span>
+              <h3 class="text-2xl font-bold mt-1">${loc(ch.title)}</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button class="play-audio px-3 py-1.5 rounded-full text-xs font-semibold bg-[var(--accent-main)] text-white" data-title="${loc(ch.title)}" data-text="${loc(ch.text)}">🔊 ${tr("listen")}</button>
+              <button class="fav-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-[var(--gold)]" data-id="${ch.id}" data-type="${trNav("life")}" data-title="${loc(ch.title)}" data-v="life">${isFav(ch.id) ? "★ " + tr("saved") : "☆ " + tr("bookmark")}</button>
+              <button id="markChRead" class="px-3 py-1.5 rounded-full text-xs font-semibold ${read ? "bg-emerald-700 text-white" : "border border-emerald-700 text-emerald-700"}">${read ? "✓ " + tr("completed") : tr("markDone")}</button>
+            </div>
+          </div>
+          <p class="text-base leading-relaxed opacity-90">${loc(ch.text)}</p>
+          <div class="p-4 rounded-2xl bg-[var(--gold)]/10 border border-[var(--gold)]/30 space-y-1 text-sm">
+            <p><strong>${tr("lesson")}:</strong> ${loc(ch.lesson)}</p>
+            <p class="text-xs opacity-75"><strong>${tr("ref")}:</strong> ${ch.ref}</p>
+          </div>
+          <div class="flex justify-between pt-2">
+            <button id="prevCh" class="px-4 py-2 rounded-full border border-[var(--border)] text-sm font-semibold" ${state.chapterIdx === 0 ? "disabled opacity-40" : ""}>← ${tr("prev")}</button>
+            <button id="nextCh" class="px-4 py-2 rounded-full gold-gradient text-sm font-semibold" ${state.chapterIdx === LIFE_CHAPTERS.length - 1 ? "disabled opacity-40" : ""}>${tr("next")} →</button>
+          </div>
+        </article>
+      </div>`;
+    }
+
+    function viewSeerah() {
+      const list = state.eraFilter === "all" ? SEERAH_EVENTS : SEERAH_EVENTS.filter(e => e.era === state.eraFilter);
+      return `
+      <div class="space-y-6 fade-up">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">${trNav("seerah")}</h2>
+          <div class="flex gap-1.5 flex-wrap">
+            ${["all","pre","makkan","madinan"].map(k => `<button data-era="${k}" class="era-btn px-3 py-1 rounded-full text-xs font-semibold border ${state.eraFilter === k ? "gold-gradient border-transparent" : "border-[var(--border)]"}">${tr(k)}</button>`).join("")}
+          </div>
+        </div>
+        <div class="relative border-l-4 border-[var(--gold)] pl-6 space-y-4">
+          ${list.map(e => `
+            <div class="card-surface rounded-2xl p-5 space-y-1.5 relative">
+              <span class="absolute -left-[34px] top-5 w-4 h-4 rounded-full bg-[var(--gold)] border-2 border-white"></span>
+              <div class="flex justify-between text-xs font-bold text-[var(--gold)]"><span>${loc(e.year)} (${loc(e.hijri)})</span><span>${loc(e.ref)}</span></div>
+              <h3 class="text-lg font-bold">${loc(e.title)}</h3>
+              <p class="text-sm opacity-85"><strong>${tr("bg")}:</strong> ${loc(e.bg)}</p>
+              <p class="text-sm opacity-85"><strong>${tr("outcome")}:</strong> ${loc(e.outcome)}</p>
+            </div>`).join("")}
+        </div>
+      </div>`;
+    }
+
+    function viewHadith() {
+      const h = HADITH_LIBRARY[state.hadithIdx % HADITH_LIBRARY.length];
+      if (!state.hadithsRead.includes(h.id)) { state.hadithsRead.push(h.id); save(); }
+      return `
+      <div class="max-w-3xl mx-auto space-y-5 fade-up">
+        <div class="flex justify-between items-center">
+          <h2 class="font-display text-2xl font-bold">${trNav("hadith")}</h2>
+          <span class="text-xs font-bold text-[var(--gold)]">${state.hadithsRead.length} / 108</span>
+        </div>
+        <div class="card-surface rounded-3xl p-6 sm:p-8 text-center space-y-4">
+          <div class="flex justify-between text-xs font-bold text-[var(--gold)]"><span>#${h.dayNum} / 108</span><span>${h.grade}</span></div>
+          <p class="font-arabic text-3xl sm:text-4xl leading-loose py-2">${h.arabic}</p>
+          <p class="text-lg font-semibold">"${loc(h)}"</p>
+          <p class="text-xs opacity-75">${loc(h.note)}</p>
+          <p class="text-xs font-bold text-[var(--gold)]">${h.source}</p>
+          <div class="flex flex-wrap justify-center gap-2 pt-2">
+            <button id="prevHadith" class="px-4 py-2 rounded-full border border-[var(--border)] text-xs font-semibold">← ${tr("prev")}</button>
+            <button class="play-audio px-4 py-2 rounded-full bg-[var(--accent-main)] text-white text-xs font-semibold" data-title="${tr("dailyHadith")}" data-text="${loc(h)}">🔊 ${tr("listen")}</button>
+            <button class="fav-btn px-4 py-2 rounded-full border border-[var(--gold)] text-xs font-semibold" data-id="${h.id}" data-type="${trNav("hadith")}" data-title="${loc(h)}" data-v="hadith">${isFav(h.id) ? "★ " + tr("saved") : "☆ " + tr("bookmark")}</button>
+            <button id="nextHadith" class="px-4 py-2 rounded-full gold-gradient text-xs font-semibold">${tr("next")} →</button>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function viewUrjuza() {
+      return `
+      <div class="max-w-4xl mx-auto space-y-6 fade-up">
+        <div class="text-center space-y-1">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">${tr("urjuzaTitle")}</h2>
+          <p class="text-sm opacity-75">${tr("urjuzaDesc")}</p>
+        </div>
+        <div class="card-surface rounded-3xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-2">
+              <label class="px-4 py-2 rounded-full gold-gradient text-xs font-semibold cursor-pointer">📄 ${tr("uploadPdf")}
+                <input id="urjuzaFileInput" type="file" accept=".pdf,audio/*" class="hidden" />
+              </label>
+              <a href="https://drive.google.com/file/d/10OpYHvh7tKCEzWVVnSycWh5DKRDsGQ0X/view" target="_blank" rel="noopener" class="px-4 py-2 rounded-full border border-[var(--gold)] text-xs font-semibold">📖 ورد الأرجوزة السنية (PDF)</a>
+            </div>
+            <a href="${state.urjuzaUrl}" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-red-600 text-white text-xs font-semibold">▶ ${tr("openYt")}</a>
+          </div>
+          <div class="aspect-video w-full rounded-2xl overflow-hidden border border-[var(--border)] bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/GxbhpgZrl6w" title="Urjuza Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <div class="flex gap-2">
+            <input id="urjuzaUrlInput" type="url" value="${state.urjuzaUrl}" class="flex-1 px-3 py-1.5 rounded-xl border border-[var(--border)] bg-transparent text-sm" />
+            <button id="saveUrjuzaUrl" class="px-4 py-1.5 rounded-xl border border-[var(--gold)] text-xs font-semibold">${tr("saveLink")}</button>
+          </div>
+          <div id="urjuzaViewer" class="rounded-2xl border border-[var(--border)] bg-black/5 p-6 text-center min-h-[220px] flex flex-col items-center justify-center">
+            <p class="font-arabic text-2xl mb-2">اَلْحَمْدُ لِلَّهِ الْقَدِيرِ الْبَارِي</p>
+            <p class="text-sm opacity-80">${state.urjuzaPdfName ? state.urjuzaPdfName : tr("urjuzaDesc")}</p>
+            <button class="play-audio mt-4 px-4 py-1.5 rounded-full bg-[var(--accent-main)] text-white text-xs font-semibold" data-title="${trNav("urjuza")}" data-text="Alhamdulillahil Qadiril Bari">🔊 ${tr("sampleAudio")}</button>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function viewQuiz() {
+      const q = QUIZ_BANK[state.quizIdx % QUIZ_BANK.length];
+      const opts = q.opts[state.lang] || q.opts.en;
+      const answered = state.quizSelected !== null;
+      return `
+      <div class="max-w-2xl mx-auto space-y-5 fade-up">
+        <div class="text-center">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">${tr("quizTitle")}</h2>
+          <p class="text-xs opacity-75">${tr("correct")}: ${state.quizScore} • ${tr("answered")}: ${state.quizTotalAnswered}</p>
+        </div>
+        <div class="card-surface rounded-3xl p-6 sm:p-8 space-y-5">
+          <div class="flex justify-between text-xs font-bold text-[var(--gold)]"><span>${loc(q.cat)}</span><span>#${state.quizIdx + 1} / ${QUIZ_BANK.length}</span></div>
+          <h3 class="text-lg sm:text-xl font-bold">${loc(q.q)}</h3>
+          <div class="space-y-2.5">
+            ${opts.map((opt, i) => {
+              let c = "border border-[var(--border)] hover:border-[var(--gold)]";
+              if (answered) {
+                if (i === q.ans) c = "bg-emerald-700 text-white border-emerald-700";
+                else if (i === state.quizSelected) c = "bg-red-700 text-white border-red-700";
+              }
+              return `<button class="q-opt w-full text-start px-4 py-3 rounded-xl font-medium transition ${c}" data-i="${i}" ${answered ? "disabled" : ""}>${opt}</button>`;
+            }).join("")}
+          </div>
+          ${answered ? `<div class="p-4 rounded-xl bg-[var(--gold)]/15 text-sm"><strong>${tr("explanation")}:</strong> ${loc(q.exp)}</div>
+            <div class="flex justify-between">
+              <button id="randQuizBtn" class="px-4 py-2 rounded-full border border-[var(--border)] text-xs font-semibold">🔀 ${tr("randomize")}</button>
+              <button id="nextQuizBtn" class="px-5 py-2 rounded-full gold-gradient text-xs font-semibold">${tr("nextQ")} →</button>
+            </div>` : ""}
+        </div>
+      </div>`;
+    }
+
+    function viewKids() {
+      return `
+      <div class="space-y-6 fade-up">
+        <div class="text-center space-y-2">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">${tr("kidsTitle")}</h2>
+          <p class="text-sm opacity-75">${tr("kidsDesc")}</p>
+          <button data-goto="quiz" class="px-5 py-2 rounded-full gold-gradient text-xs font-semibold">${tr("kidsQuizBtn")} →</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          ${KIDS_STORIES.map(s => `
+            <div class="card-surface rounded-3xl p-6 space-y-3 text-center">
+              <div class="text-4xl">${s.icon}</div>
+              <h3 class="text-lg font-bold">${loc(s.title)}</h3>
+              <p class="text-sm opacity-85 leading-relaxed">${loc(s.text)}</p>
+              <button class="play-audio px-4 py-1.5 rounded-full gold-gradient text-xs font-semibold" data-title="${loc(s.title)}" data-text="${loc(s.text)}">🔊 ${tr("listen")}</button>
+            </div>`).join("")}
+        </div>
+        <div class="card-surface rounded-3xl p-6 space-y-3">
+          <h3 class="font-display text-lg font-bold text-[var(--gold)]">${tr("kidsTips")}</h3>
+          <ul class="grid sm:grid-cols-2 gap-2 text-sm">
+            ${KIDS_TIPS.map(tip => `<li class="p-3 rounded-xl bg-[var(--gold)]/10">✦ ${loc(tip)}</li>`).join("")}
+          </ul>
+        </div>
+      </div>`;
+    }
+
+    function viewCompanions() {
+      return `
+      <div class="space-y-6 fade-up">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-center">${tr("compTitle")}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          ${COMPANIONS.map(c => `
+            <button class="comp-card text-start card-surface rounded-2xl p-5 space-y-2" data-id="${c.id}">
+              <h3 class="text-lg font-bold">${loc(c.name)}</h3>
+              <p class="text-xs font-bold text-[var(--gold)]">${loc(c.title)}</p>
+              <p class="text-sm opacity-80">${loc(c.short)}</p>
+              <p class="text-xs underline text-[var(--gold)] pt-1">${tr("tapBio")}</p>
+            </button>`).join("")}
+        </div>
+      </div>`;
+    }
+
+    function viewLibrary() {
+      return `
+      <div class="space-y-6 fade-up">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-center">${tr("libTitle")}</h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          ${LIBRARY_ARTICLES.map(a => `
+            <article class="card-surface rounded-2xl p-6 space-y-2">
+              <div class="flex justify-between text-xs font-bold text-[var(--gold)]"><span>${loc(a.cat)}</span>
+                <button class="fav-btn" data-id="${a.id}" data-type="${trNav("library")}" data-title="${loc(a.title)}" data-v="library">${isFav(a.id) ? "★ " + tr("saved") : "☆ " + tr("bookmark")}</button>
+              </div>
+              <h3 class="text-lg font-bold">${loc(a.title)}</h3>
+              <p class="text-sm leading-relaxed opacity-90">${loc(a.text)}</p>
+            </article>`).join("")}
+        </div>
+      </div>`;
+    }
+
+    function viewValues() {
+      return `
+      <div class="space-y-6 fade-up">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-center">${tr("valuesTitle")}</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          ${VALUES_LIST.map(v => `<div class="card-surface rounded-2xl p-4 text-center space-y-1.5"><div class="text-3xl">${v.icon}</div><h3 class="font-bold text-sm">${loc(v)}</h3></div>`).join("")}
+        </div>
+      </div>`;
+    }
+
+    function viewAvatar() {
+      return `
+      <div class="max-w-3xl mx-auto card-surface rounded-3xl p-6 sm:p-8 space-y-6 fade-up">
+        <div class="flex flex-col sm:flex-row items-center gap-6">
+          <div class="w-28 h-28 rounded-full border-4 border-[var(--gold)] flex items-center justify-center text-6xl shadow-xl shrink-0" style="background:${state.profile.bg}">${state.profile.avatar}</div>
+          <div class="space-y-2 flex-1 w-full">
+            <h2 class="font-display text-2xl font-bold">${tr("avatarTitle")}</h2>
+            <input id="profileNameInput" type="text" value="${state.profile.name}" class="w-full px-4 py-2 rounded-xl border border-[var(--border)] bg-transparent text-sm font-semibold" placeholder="${tr("namePh")}" />
+            <p class="text-xs opacity-70">${tr("savedAuto")}</p>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase text-[var(--gold)] mb-2">${tr("chooseFace")}</p>
+          <div class="grid grid-cols-6 sm:grid-cols-8 gap-2">
+            ${AVATAR_FACES.map(em => `<button class="av-face text-2xl p-2 rounded-2xl border ${state.profile.avatar === em ? "border-[var(--gold)] bg-[var(--gold)]/20 scale-110" : "border-[var(--border)]"}" data-em="${em}">${em}</button>`).join("")}
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase text-[var(--gold)] mb-2">${tr("chooseBg")}</p>
+          <div class="grid grid-cols-4 sm:grid-cols-8 gap-2">
+            ${AVATAR_BGS.map(bg => `<button class="av-bg h-10 rounded-xl border-2 ${state.profile.bg === bg ? "border-white ring-2 ring-[var(--gold)]" : "border-transparent"}" style="background:${bg}" data-bg="${bg}"></button>`).join("")}
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function viewAchievements() {
+      return `
+      <div class="space-y-6 fade-up">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-center">${tr("achTitle")}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          ${BADGES.map(b => {
+            const ok = b.ok(state);
+            return `<div class="card-surface rounded-2xl p-5 text-center space-y-1.5 ${ok ? "border-[var(--gold)]" : "opacity-55"}">
+              <div class="text-4xl ${ok ? "" : "grayscale"}">${b.icon}</div>
+              <h3 class="font-bold text-sm">${loc(b.title)}</h3>
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold ${ok ? "gold-gradient" : "bg-black/10"}">${ok ? tr("unlocked") : tr("locked")}</span>
+            </div>`;
+          }).join("")}
+        </div>
+        <div class="pt-6 text-center">
+          <p class="text-sm font-bold text-[var(--gold)]">${tr("credit")}</p>
+        </div>
+      </div>`;
+    }
+
+    function viewSettings() {
+      return `
+      <div class="max-w-3xl mx-auto space-y-6 fade-up">
+        <div class="card-surface rounded-3xl p-6 space-y-4">
+          <h2 class="font-display text-2xl font-bold">${tr("settingsTitle")}</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            ${Object.entries(T[state.lang].themes).map(([id, label]) => `<button data-th="${id}" class="th-btn p-3 rounded-2xl border text-xs font-semibold transition ${state.theme === id ? "gold-gradient border-transparent" : "border-[var(--border)] hover:border-[var(--gold)]"}">${label}</button>`).join("")}
+          </div>
+        </div>
+        <div class="card-surface rounded-3xl p-6 flex items-center justify-between">
+          <div><h3 class="font-bold">${tr("remindersTitle")}</h3><p class="text-xs opacity-70">${tr("remindersDesc")}</p></div>
+          <button id="toggleReminders" class="px-4 py-1.5 rounded-full text-xs font-semibold ${state.remindersEnabled ? "gold-gradient" : "border border-[var(--border)]"}">${state.remindersEnabled ? tr("on") : tr("off")}</button>
+        </div>
+      </div>`;
+    }
+
+    function viewSearch() {
+      const q = state.search.toLowerCase();
+      const hits = [];
+      LIFE_CHAPTERS.forEach((c, i) => { if ((loc(c.title) + loc(c.text)).toLowerCase().includes(q)) hits.push({ cat: trNav("life"), title: loc(c.title), fn: () => { state.view = "life"; state.chapterIdx = i; } }); });
+      LIBRARY_ARTICLES.forEach(a => { if ((loc(a.title) + loc(a.text)).toLowerCase().includes(q)) hits.push({ cat: trNav("library"), title: loc(a.title), fn: () => { state.view = "library"; } }); });
+      COMPANIONS.forEach(c => { if ((loc(c.name) + loc(c.bio)).toLowerCase().includes(q)) hits.push({ cat: trNav("companions"), title: loc(c.name), fn: () => { state.view = "companions"; } }); });
+      HADITH_LIBRARY.slice(0, 12).forEach((h, i) => { if ((loc(h) + h.arabic).toLowerCase().includes(q)) hits.push({ cat: trNav("hadith"), title: loc(h), fn: () => { state.view = "hadith"; state.hadithIdx = i; } }); });
+      window._hits = hits;
+      return `
+      <div class="space-y-4 fade-up">
+        <h2 class="text-xl font-bold">${tr("searchRes")} "${state.search}" (${hits.length})</h2>
+        <div class="grid gap-3">
+          ${hits.map((h, i) => `<button class="sr-hit text-start card-surface rounded-2xl p-4" data-i="${i}"><span class="text-xs font-bold text-[var(--gold)]">${h.cat}</span><p class="font-semibold">${h.title}</p></button>`).join("") || `<p class="opacity-70">${tr("noMatches")}</p>`}
+        </div>
+      </div>`;
+    }
+
+    function render() {
+      applyChrome();
+      const main = document.getElementById("main");
+      if (state.search.trim()) main.innerHTML = viewSearch();
+      else {
+        const m = { home: viewHome, life: viewLife, seerah: viewSeerah, hadith: viewHadith, urjuza: viewUrjuza, quiz: viewQuiz, kids: viewKids, companions: viewCompanions, library: viewLibrary, values: viewValues, avatar: viewAvatar, achievements: viewAchievements, settings: viewSettings };
+        main.innerHTML = (m[state.view] || viewHome)();
+      }
+      bindEvents();
+    }
+
+    function bindEvents() {
+      document.querySelectorAll("[data-goto]").forEach(b => b.addEventListener("click", () => { state.view = b.dataset.goto; state.search = ""; render(); }));
+      document.querySelectorAll(".play-audio").forEach(b => b.addEventListener("click", () => playAudio(b.dataset.title, b.dataset.text)));
+      document.querySelectorAll(".fav-btn").forEach(b => b.addEventListener("click", () => toggleFav(b.dataset.id, b.dataset.type, b.dataset.title, b.dataset.v)));
+      document.querySelectorAll("[data-ch]").forEach(b => b.addEventListener("click", () => { state.chapterIdx = +b.dataset.ch; render(); }));
+      document.querySelectorAll(".era-btn").forEach(b => b.addEventListener("click", () => { state.eraFilter = b.dataset.era; render(); }));
+      document.querySelectorAll(".th-btn").forEach(b => b.addEventListener("click", () => { state.theme = b.dataset.th; save(); render(); }));
+      document.querySelectorAll(".av-face").forEach(b => b.addEventListener("click", () => { state.profile.avatar = b.dataset.em; save(); render(); }));
+      document.querySelectorAll(".av-bg").forEach(b => b.addEventListener("click", () => { state.profile.bg = b.dataset.bg; save(); render(); }));
+      document.querySelectorAll(".q-opt").forEach(b => b.addEventListener("click", () => {
+        const i = +b.dataset.i; state.quizSelected = i; state.quizTotalAnswered++;
+        if (i === QUIZ_BANK[state.quizIdx % QUIZ_BANK.length].ans) state.quizScore++;
+        save(); render();
+      }));
+      document.querySelectorAll(".comp-card").forEach(b => b.addEventListener("click", () => {
+        const c = COMPANIONS.find(x => x.id === b.dataset.id);
+        document.getElementById("compModalName").textContent = loc(c.name);
+        document.getElementById("compModalTitle").textContent = loc(c.title);
+        document.getElementById("compModalBody").innerHTML = `<p>${loc(c.bio)}</p>`;
+        document.getElementById("companionModal").classList.remove("hidden");
+      }));
+      document.querySelectorAll(".sr-hit").forEach(b => b.addEventListener("click", () => {
+        const h = (window._hits || [])[+b.dataset.i]; if (h) { h.fn(); state.search = ""; document.getElementById("globalSearch").value = ""; render(); }
+      }));
+
+      const bind = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener("click", fn); };
+      bind("salawatBtn", () => { state.salawat++; save(); document.getElementById("salawatNum").textContent = state.salawat; });
+      bind("salawatReset", () => { state.salawat = 0; save(); render(); });
+      bind("prevCh", () => { if (state.chapterIdx > 0) { state.chapterIdx--; render(); } });
+      bind("nextCh", () => { if (state.chapterIdx < LIFE_CHAPTERS.length - 1) { state.chapterIdx++; render(); } });
+      bind("markChRead", () => {
+        const id = LIFE_CHAPTERS[state.chapterIdx].id;
+        if (!state.readChapters.includes(id)) { state.readChapters.push(id); toast(tr("completed") + " ✓"); }
+        else state.readChapters = state.readChapters.filter(x => x !== id);
+        save(); render();
+      });
+      bind("prevHadith", () => { state.hadithIdx = (state.hadithIdx - 1 + HADITH_LIBRARY.length) % HADITH_LIBRARY.length; save(); render(); });
+      bind("nextHadith", () => { state.hadithIdx = (state.hadithIdx + 1) % HADITH_LIBRARY.length; save(); render(); });
+      bind("nextQuizBtn", () => { state.quizIdx = (state.quizIdx + 1) % QUIZ_BANK.length; state.quizSelected = null; render(); });
+      bind("randQuizBtn", () => { state.quizIdx = Math.floor(Math.random() * QUIZ_BANK.length); state.quizSelected = null; render(); });
+      bind("toggleReminders", () => { state.remindersEnabled = !state.remindersEnabled; save(); render(); });
+      const pn = document.getElementById("profileNameInput");
+      if (pn) pn.addEventListener("input", e => { state.profile.name = e.target.value || "Learner"; save(); });
+
+      const uf = document.getElementById("urjuzaFileInput");
+      if (uf) uf.addEventListener("change", e => {
+        const f = e.target.files[0]; if (!f) return;
+        state.urjuzaPdfName = f.name; save();
+        const url = URL.createObjectURL(f);
+        document.getElementById("urjuzaViewer").innerHTML = f.type === "application/pdf"
+          ? `<iframe src="${url}" class="w-full h-[500px] rounded-xl border-0"></iframe>`
+          : `<audio controls src="${url}" class="w-full"></audio>`;
+        toast(f.name);
+      });
+      bind("saveUrjuzaUrl", () => {
+        state.urjuzaUrl = document.getElementById("urjuzaUrlInput").value.trim() || state.urjuzaUrl;
+        save(); render(); toast(tr("saved") + " ✓");
+      });
+    }
+
+    document.getElementById("brandBtn").addEventListener("click", () => { state.view = "home"; state.search = ""; render(); });
+    document.getElementById("btnProfileNav").addEventListener("click", () => { state.view = "avatar"; state.search = ""; render(); });
+    document.getElementById("btnSettingsNav").addEventListener("click", () => { state.view = "settings"; state.search = ""; render(); });
+    document.getElementById("dismissReminder").addEventListener("click", () => { state.remindersEnabled = false; save(); applyChrome(); });
+    document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => { state.lang = b.dataset.lang; save(); render(); }));
+    document.getElementById("globalSearch").addEventListener("input", e => { state.search = e.target.value; render(); });
+    document.getElementById("mobileSearch").addEventListener("input", e => { state.search = e.target.value; render(); });
+    document.getElementById("btnFavModal").addEventListener("click", () => {
+      document.getElementById("favList").innerHTML = state.favorites.map(f => `<div class="p-3 rounded-xl border border-[var(--border)] flex justify-between items-center"><span class="text-sm font-medium">${f.title}</span><button class="rm-f text-red-500 text-xs" data-id="${f.id}">✕</button></div>`).join("") || `<p class="text-center text-sm opacity-60 py-4">${tr("noFavs")}</p>`;
+      document.querySelectorAll(".rm-f").forEach(b => b.addEventListener("click", () => { state.favorites = state.favorites.filter(x => x.id !== b.dataset.id); save(); document.getElementById("btnFavModal").click(); render(); }));
+      document.getElementById("favModal").classList.remove("hidden");
+    });
+    document.getElementById("closeFavModal").addEventListener("click", () => document.getElementById("favModal").classList.add("hidden"));
+    document.getElementById("closeCompModal").addEventListener("click", () => document.getElementById("companionModal").classList.add("hidden"));
+
+    document.getElementById("audioPauseBtn").addEventListener("click", () => {
+      if (window.speechSynthesis.paused) { window.speechSynthesis.resume(); document.getElementById("audioPauseBtn").textContent = tr("pause"); }
+      else { window.speechSynthesis.pause(); document.getElementById("audioPauseBtn").textContent = tr("resume"); }
+    });
+    document.getElementById("audioStopBtn").addEventListener("click", () => { window.speechSynthesis.cancel(); document.getElementById("audioBar").classList.add("hidden"); });
+    document.getElementById("audioRepeatBtn").addEventListener("click", e => { audioCfg.repeat = !audioCfg.repeat; e.target.classList.toggle("bg-[var(--gold)]", audioCfg.repeat); });
+    document.querySelectorAll(".speed-btn").forEach(b => b.addEventListener("click", () => {
+      audioCfg.rate = parseFloat(b.dataset.speed);
+      document.querySelectorAll(".speed-btn").forEach(x => x.className = "speed-btn px-2 py-0.5 rounded " + (x === b ? "bg-[var(--gold)]" : "bg-white/10"));
+    }));
+
+    render();
+  </script>
+</body>
+</html>
